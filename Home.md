@@ -1,0 +1,7 @@
+Welcome to the Zamiacad-Rulechecker wiki!
+  
+This wiki corresponds to the version V4.0 of the tool.
+ 
+It describes for both Windows and Linux environment:
+* How to compile the tool as a Zamiacad plugin
+* How to install the tool as a Zamiacad plugin
