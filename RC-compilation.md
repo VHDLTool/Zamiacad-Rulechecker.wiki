@@ -1,6 +1,10 @@
 To create a plugin to be added in an existed version of eclipse, we shall proceed as follows:
 First, we have to create a new project. This project has to be a “feature project”.
-RCPluginCreation.png
+![](./resources/RCPluginCreation.png)
+
+ou
+
+[https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/resources/RCPluginCreation.png|alt=creation]]
  
 On the next window, you must select “Initialize from the plug-ins list”
 RCInitializeFromList.png
