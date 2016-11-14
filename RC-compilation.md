@@ -13,7 +13,7 @@ Then modify the size « Download Size » and « Installation Size » for the two
  
 Save the modifications.
 Then, we have to create a new project. This new project has to be « Update Site Project ».
-![](./resources/RCUpdateSiteProject.png)
+ ![](./resources/RCUpdateSiteProject.png)
 
 In the tab « Site Map » of the folder « site.xml » create a new category « CAD »
  ![](./resources/RCAddNewCategory.png)
