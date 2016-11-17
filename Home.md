@@ -5,3 +5,4 @@ This wiki corresponds to the version V4.0 of the tool.
 It describes for both Windows and Linux environment:
 * How to [compile](RC-compilation) the tool as a Zamiacad plugin
 * How to [install](RC-installation) the tool as a Zamiacad plugin
+* How to [use](RC-usage) the tool as a Zamiacad plugin
