@@ -181,7 +181,132 @@ begin
 end process;
 ```
 
-   Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
+Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
 
 __Limitations__: none
+
+# Reset per project (SRS_REQ_FEAT_RST_PRJ)
+
+__Rationale__: The objective is to list all reset sources in the project.
+
+__Detailed Description__: For each reset issue to the reset identification, find the reset source. 
+
+Three types of reset source can be retrieved:
+* Input port : reset source comes from an input port of top of VLSI project
+```python
+entity fpgaicu is
+
+port(
+		Reset_n : in  Std_Logic;	 -- input port
+```
+* Instance Output : reset source comes from an output of a black box (eg CLKINT)
+`\$1I218\ : CLKINT port map(A => RESET_B, Y => \$1N96\);`
+* Signal assignment : reset source comes from a signal assignment : direct assignment, assignment with combinational logic, assignment in process
+```python
+reset1 <= reset;  -- direct assignment
+
+reset1 <= reset_A and not B; -- assignment with combinational logic
+
+process(clk, rst)
+begin
+   	if rst ='0' then 
+        rst_resync <= '0'; -- assignment in process
+	elsif rising_edge(clk) then
+        rst_resync <= ‘1’;
+	end if;
+end process;
+```
+
+Each reset source is tagged with the entity name, architecture name, the filename, line number. This creates a list of reset sources.
+
+__Limitations__: none at this level.
+
+# Registers identification (SRS_REQ_FEAT_REG_PRJ)
+
+__Rationale__: The objective aims to estimate the resource of the VLSI project in terms of registers, prior to synthesis and also to identify all registers so that it can be possible to check their correct initialization and the potential clock domain change between each register.
+
+__Detailed Description__: With the help on the clock identification tool (see SRS_REQ_FEAT_FN15), all the synchronous process are listed. 
+
+* All signals listed after the clock use (rising_edge(clk), falling_edge(clk), etc.) until next end if; statement are seen as registers.
+* There are different types of registers:
+  * Discrete : Std_logic
+  * Vector : Std_logic_vector, Array
+  * Vector Part : individual use of bit in vector signal
+  * Record : Aggregation of heterogenous elements – custom definition
+  * Enumeration : List of states – custom definition
+* Each register is attached to a synchronous process and thus a clock signal.
+
+The list of parameters reported for each register is given in the synthesis section.
+
+__Limitations__: at this level none, see parent for any limitation
+
+# Input of combinational process (SRS_REQ_FEAT_COMB_INPUT)
+
+__Rationale__: The objective aims to list all inputs of combinational processes in order to check with another requirement whether the sensitivity list is complete.
+
+__Detailed Description__: With the help on the clock identification tool (see SRS_REQ_FEAT_FN15), all the combinational processes are identified. 
+
+* Within the body of the process, all signals used at the right side of "<=" or ":=" statements are considered as inputs. 
+* Similarly, all signals used in the conditional expression (if, elsif, etc) or case are also considered as inputs.
+* There are different types of inputs:
+  * Discrete : Std_logic
+  * Vector : Std_logic_vector, Array
+  * Vector Part : individual use of bit in vector signal
+  * Record : Aggregation of heterogenous elements – custom definition
+  * Enumeration : List of states – custom definition
+
+The list of parameters reported for each input is given in the synthesis section.
+
+__Limitations__: at this level none, see parent for any limitation.
+
+# Input output identification (SRS_REQ_FEAT_IO_PRJ)
+
+__Rationale__: The objective is to list all Input/output in the project.
+
+__Detailed Description__: For each component in VLSI project, list all Input/output.
+
+In this example, the function list the signals appearing in the “port” element: “Clk_20MHZ”, “RESET_N”, … as input/output object.
+```python
+library IEEE;
+use IEEE.Std_Logic_1164.all;
+
+
+entity RAZWDG is
+
+   port(
+
+		-- Horloge et reset
+
+		Clk_20MHZ		: in  Std_Logic;     
+		RESET_N		: in  Std_Logic;	
+
+		CS_WDG		 	: in  Std_Logic
+		Data_in		: in  Std_Logic;
+		RAZ_WDG		: out  Std_Logic
+		);
+```
+
+__Limitations__: none.
+
+# Object identification (SRS_REQ_FEAT_OBJ_ID)
+
+__Rationale__: The objective is to list all objects in the project.
+
+__Detailed Description__: For each component in VLSI project, list all Input/output, for each synchronous process list all register and for each asynchronous process list all combinational input. For more details, see the specific function.
+
+__Limitations__: at this level none, see parent for any limitation.
+
+# Number of Line per process (SRS_REQ_FEAT_CNT)
+
+__Rationale__: The objective is to count the number of lines per process so as to identify which process is complex.
+
+__Detailed Description__:  
+
+* With the help of AST of ZamiaCad, all the processes are identified
+* For each one, the number of line is counted between the declaration of the process and the last statement in the process.
+* A report lists for each process listed in the VLSI the number of lines
+* The list of parameters reported for each process is given in the synthesis section
+
+__Limitations__: The measured line number is not strictly the line number of the process. The figure is a bit lower because the number of lines is given between process declaration and latest statement. 
+
 
