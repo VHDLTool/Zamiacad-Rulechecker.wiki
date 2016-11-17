@@ -88,6 +88,7 @@ When the user executes the "SRS_REQ_FEAT_AR3" function, 2 reports are built one 
 In the descending report, the logical cone function searches the different sources of the selected object.
 
 To find a signal source of the selected object, we consider all signals at the right of the operator "<=", for example: in this assignment signal_A <= signal_B and signal_C; signal_B and signal_C are signal sources of the selected signal_A. 
+
 For this research the user can see some stop condition: 
 
 * Max stage : in case when max stage is reached
@@ -122,4 +123,30 @@ For this research the user can see some stop condition:
 * Constant : in case of a signal assignment to a constant
 
 __Limitations__: The user can choose the max stage number, some signals may have many sources or sinks, and treatment of logical cone can be very long, it is recommended to gradually increase the stage number to prevent the tool turns long without giving control to the user.
+
+#Clock Mix Edge (SRS_REQ_FEAT_AR6)
+
+__Rationale__: The objective is to check that there is only one edge detection mechanism used for each clock source.
+
+__Detailed Description__:  Search Clock VHDL elements in VLSI project with “Clock identification” function, and verify that clock are always used with the same edge (falling edge or rising edge).
+
+Three reports are created:
+* The most detailed report contains all clocks per entity per process. Each clock is connected to a specific clock source as obtained in SRS_REQ_FEAT_CLK_PRJ. Then, for each clock used in process, the edge is indicated, so it permits to identify on which process a particular clock source is used either on rising or falling edge.
+* The second report says for each entity of the VLSI project and for each clock source if it is used on rising edge, falling edge or both edges. It permits to identify in which entity a clock is used on both edges.
+* The third report says for every clock source in a VLSI project if it is used exclusively on rising edge, falling edge or both edges.
+
+__Limitations__: none at this level.
+
+# Reset mix level (SRS_REQ_FEAT_AR7)
+
+__Rationale__: The objective is to check that reset signal uses two distinct activation level.
+
+__Detailed Description_:  Search Reset VHDL elements in VLSI project with “Reset identification” function, and verify that the reset signal is used with two distinct activation levels.
+
+Three reports are created:
+* The most detailed report contains all reset per entity per process. Each reset is connected to a specific reset source as obtained in SRS_REQ_FEAT_RST_PRJ. Then, for each reset used in process, the level is indicated, so it permits to identify on which process a particular reset source is used either on high or low level.
+* The second report says for each entity of the VLSI project and for each reset source if it is used on high level, low level or both levels. It permits to identify in which entity a reset is used on both levels.
+* The third report says for every reset source in a VLSI project if it is used exclusively on high level, low level or both levels.
+
+__Limitations__: none at this level.
 
