@@ -181,7 +181,7 @@ begin
 end process;
 ```
 
-  Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
+   Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
 
 __Limitations__: none
 
