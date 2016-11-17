@@ -7,5 +7,5 @@ We are now ready to use the Rulechecker. We can:
 * [Configure](RC-configuration) it
 * [Launch](RC-launch) tools and rules verification
 
-Test ![XSD](XSD.xsd)
+Test ![XSD](rc_report_tool.xsd)
 
