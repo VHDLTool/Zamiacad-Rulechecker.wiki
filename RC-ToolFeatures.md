@@ -8,8 +8,8 @@ The criteria for detecting clock are:
 
 * Clock signal detection is done inside “process”
 * The following expressions shall represent a rising edge clock
-..* `RISING_EDGE(clk_signal_name)`
-..* `clk_signal_name = '1' and clk_signal_name'EVENT`
+...* `RISING_EDGE(clk_signal_name)`
+...* `clk_signal_name = '1' and clk_signal_name'EVENT`
 ..* `clk_signal_name'EVENT and clk_signal_name = '1'`
 ..* `clk_signal_name = '1' and not clk_signal_name'STABLE`
 ..* `not clk_signal_name'STABLE and clk_signal_name = '1'`
@@ -26,7 +26,7 @@ Limitations: The VHDL TOOL is only capable to detect clocks inside process. At t
 
 Furthermore, the VHDL TOOL does not detect clocks when they are combined with additional combinatory.
 
-In this example the clock signal clk_A isn’t detected.
+In this example the clock signal clk_A isn’t detected:
 
 ```python
 P_TEST2 : process(clk_A, A_reset, B_reset)
