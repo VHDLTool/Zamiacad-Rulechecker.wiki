@@ -9,7 +9,7 @@ Each rc_* file must be located in rule_checker folder, BuildPath.txt must be at 
 
 # rc_config.txt
 
-While using tools of the software (eg: Line counter REQ_FEAT_FN20), you can choose the files that are parsed by editing the file **rc_config.txt**. This file is auto-generated with \ as default. This way, every file from the top of the project will be parsed.
+While using tools of the software (eg: Line counter REQ_FEAT_FN20), you can choose the files that are parsed by editing the file rc_config.txt. This file is auto-generated with \ as default. This way, every file from the top of the project will be parsed.
 
 The file rc_config.txt can be edited as below for example:
 
@@ -24,7 +24,7 @@ The file rc_config.txt can be edited as below for example:
 
 # rc_config.xml
 
-The **rc_config.xml** file allows at configuring the paths where handbook rulesets are located, where log reports will be stored.
+The rc_config.xml file allows at configuring the paths where handbook rulesets are located, where log reports will be stored.
 
 Default rc_config.xml should look like this:
 
@@ -124,14 +124,14 @@ As you can see, $HANDBOOK_ROOT replaces C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\
 
 # rc_handbook_parameters.xml
 
-Handbook rules may rely on existing generic rules. A generic rule is composed of an algorithm and some generic parameters. The generic rule and parameters values are configured through the verifiers parameters file (eg rc_handbook_parameters.xml). In case that some parameters are missing in the parameters file, an error is reported to user and rule checking cannot be launched.
+Handbook rules may rely on existing generic rules. A generic rule is composed of an algorithm and some generic parameters. The generic rule and parameters values are configured through the verifiers parameters file (eg rc_handbook_parameters.xml). In case some parameters are missing in the parameters file, an error is reported to user and rule checking cannot be launched.
 
 Following figure shows content of rc_handbook_parameters.xml configuration file:
 
 ![](./resources/usage/RCHandbookParameters.png)
 
-The format of the rule checker parameters is the same as the handbook one.
+The format of the rule checker parameters is the same as the handbook one. For more information on the format please refer to the Handbook User Guide.
 
 In this example, the generic rule GEN_01200 has a single parameter of type “string” and value “_p” that should be checked as a prefix among the analyzed data during the rule verification algorithm. The other standard rule STD_00200 has two parameters of type “string”, one is “clk” and the other is “clock”, and both should be looked for and contained inside the analyzed data during the rule verification algorithm. 
 
-By default the parameters are defined in the rulechecker, but the user can choose for each rules the source of the parameters, i.e. whether the parameters should be taken from the handbook or from the rulecheker parameter file. 
+By default the source of the parameters is the rc_handbook_parameters.xml file from the rulechecker, but the user can choose for each rules a different source, i.e. whether the parameters should be taken from the handbook or from the rulecheker. 
