@@ -6,11 +6,11 @@ A window then appears with a list of all tools supported by rule checker:
 
 ![](./resources/usage/RCToolSelector.png)
 
-Only one tool needs parameters and the source is inevitably the rulechecker. This cannot be changed.
+Only one tool needs parameters (REQ_AR3_Logical_Cone) and the source is inevitably the rulechecker. This cannot be changed.
 
 The user selects which tools he wants to check and then click on launch button.
 
-The user can click on the report to open it.
+The user can click on the reports in the "Log file" column to open them.
 
 # Launch Rules verification
 
@@ -31,5 +31,5 @@ The user selects which rules he wants to check and then click on launch button.
 
 A status is given for all executed rules with associated reports in case of failed **algo** rules or reported **help** rules.
 
-The user can click on the report to open it.
+The user can click on the reports in the "Log file" column to open them.
 
