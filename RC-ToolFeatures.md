@@ -8,8 +8,8 @@ The criteria for detecting clock are:
 
 * Clock signal detection is done inside “process”
 * The following expressions shall represent a rising edge clock
-...* `RISING_EDGE(clk_signal_name)`
-...* `clk_signal_name = '1' and clk_signal_name'EVENT`
+  * `RISING_EDGE(clk_signal_name)`
+  * `clk_signal_name = '1' and clk_signal_name'EVENT`
 ..* `clk_signal_name'EVENT and clk_signal_name = '1'`
 ..* `clk_signal_name = '1' and not clk_signal_name'STABLE`
 ..* `not clk_signal_name'STABLE and clk_signal_name = '1'`
