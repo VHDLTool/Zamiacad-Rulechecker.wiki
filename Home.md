@@ -6,3 +6,4 @@ It describes for both Windows and Linux environment:
 * How to [compile](RC-compilation) the tool as a Zamiacad plugin
 * How to [install](RC-installation) the tool as a Zamiacad plugin
 * How to [use](RC-usage) the tool as a Zamiacad plugin
+* A detailed description of the [features](RC-features) 
