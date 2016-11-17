@@ -161,12 +161,10 @@ entity fpgaicu is
 
 port(
 		Clk_20MHZ      : in  Std_Logic;	 -- input port
-       	CLK_1HZOBC     : in Std_Logic;      -- input port     														
+       	CLK_1HZOBC     : in Std_Logic;      -- input port				
 ```		
 * Instance Output : clock source comes from an output of a black box (eg PLL, clock buffer, crypted file)
-```python
-\$1I218\ : CLKINT port map(A => CLK_B, Y => \$1N96\);
-```
+`\$1I218\ : CLKINT port map(A => CLK_B, Y => \$1N96\);`
 * Signal assignment : clock source comes from signal assignment : direct assignment, assignment with combinational logic, assignment in process
 ```python
 clk1 <= clk;  -- direct assignment
@@ -183,7 +181,7 @@ begin
 end process;
 ```
 
-Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
+  Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
 
 __Limitations__: none
 
