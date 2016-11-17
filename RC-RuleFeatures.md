@@ -74,7 +74,7 @@ __Rationale__: The objective is to check that clock signal name includes "clk" o
 
 __Detailed Description__: Search Clock VHDL elements in VLSI project with "Clock identification" function. Verify that the signal name contains string "clk" or "clock". 
 
-__Limitations_: none at this level
+__Limitations__: none at this level
 
 ## Name of reset signal (SRS_REQ_STD_00300)
 
@@ -132,7 +132,7 @@ __Rationale__: The objective is to check that the number of clock sources in eac
 
 __Detailed Description__: with the help of the "SRS_REQ_FEAT_CLK_PRJ" function, a report is built containing all clock sources of VLSI project and with the help of the "SRS_REQ_FEAT_FN15" function, a report is built containing all clocks per files with the associated clock source. Rule Checker can build a temporary table with the number of clock source for each file, and a violation report is built showing all clock sources per file when this number is higher than the number of expected clock source.
 
-Limitations: at this level none, see parent for any limitation.
+__Limitations__: at this level none, see parent for any limitation.
 
 ## Clock edge sensitivity (SRS_REQ_STD_04800)
 
