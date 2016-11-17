@@ -59,7 +59,65 @@ In the example, $LOG_ROOT can then be used instead of the full path C:\RC_Report
 
 ## Logs reports
 
+Two kinds of reports are made: 
+
+* Tool reports 
+* Rule reports (based on handbook files). 
+
+Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel …) 
+
+If no Log directory is defined through `<root_directory>`, default logs will be in \...\workspace\project\rule_checker\reporting\.
+
+Tool reports will be created at `<tool_directory>` location. `<tool_fileName>` will define the prefix to be added at the log filename. The other part of the log filename will contain the tool name that has been executed.
+
+For instance, when the tool “Line Counter (REQ_FEAT_FN20)” is called and the file rc_config.xml contains `<tool_fileName>rc_report_tool.xml</tool_fileName>` the report file is named *rc_report_tool_REQ_FEAT_FN20_Line counter.xml* 
+
+The principles are identical for `<rule_directory>` and `<rule_fileName>`. 
+
+In this manner, you can have different location/prefix for tools and rules reports.
+ 
+Please refer to ZamiaCad_Rule_Checker_Features_Description document for further information about Tools.
+
 ## Import Rules / Handbook files
+
+Rule Checker is based on XML handbook rulesets. We need to load handbook rulesets into the software. Handbook rulesets can be imported while creating a project or by modifying rc_config.xml.
+
+Default rc_config.xml has following content:
+
+```xml
+<!-- 
+ 	<handBook>
+ 		<handBook_fileName>C:\Projects\Handbook\handbook_CNE.xml</handBook_fileName>
+ 	</handBook> 
+-->```
+
+First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag and thus import XML files. Don’t forget to modify the path if needed.
+	
+```xml
+<handBook>
+	<handBook_fileName>C:\Projects\Handbook\handbook_CNE.xml</handBook_fileName>
+</handBook>```
+
+Handbooks are now available, and handbook_CNE.xml should be imported. Click on Rule Selector and see if rules are detected in the pop-up:
+
+![](./resources/usage/RCRuleSelector.png)
+
+You can import several handbooks at once. Just add `<handbook_fileName>` between `<handBook>` tags with the path of another handbook (e.g.: `<handBook_fileName>C:\Handbook\handbook_STD.xml</handBook_fileName>`. STD rules are now imported) 
+
+Alias created in Root Directory can also be used: 
+
+```xml
+<root_directory>
+	<alias>HANDBOOK_ROOT</alias>
+	<path>C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\LOT 1 – Handbook\rulesets\</path>
+</root_directory>
+
+<handBook>
+	<handBook_fileName>$HANDBOOK_ROOT\handbook_CNE.xml</handBook_fileName>
+	<handBook_fileName>C:\Handbook\handbook_STD.xml</handBook_fileName>
+</handBook>```
+
+As you can see, $HANDBOOK_ROOT replaces C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\Lot 1 - Handbook\Handbook\rulesets\
 
 # rc_handbook_parameters.xml
 
