@@ -141,7 +141,7 @@ __Limitations__: none at this level.
 
 __Rationale__: The objective is to check that reset signal uses two distinct activation level.
 
-__Detailed Description_:  Search Reset VHDL elements in VLSI project with “Reset identification” function, and verify that the reset signal is used with two distinct activation levels.
+__Detailed Description__:  Search Reset VHDL elements in VLSI project with “Reset identification” function, and verify that the reset signal is used with two distinct activation levels.
 
 Three reports are created:
 * The most detailed report contains all reset per entity per process. Each reset is connected to a specific reset source as obtained in SRS_REQ_FEAT_RST_PRJ. Then, for each reset used in process, the level is indicated, so it permits to identify on which process a particular reset source is used either on high or low level.
@@ -149,4 +149,41 @@ Three reports are created:
 * The third report says for every reset source in a VLSI project if it is used exclusively on high level, low level or both levels.
 
 __Limitations__: none at this level.
+
+# Clock per project (SRS_REQ_FEAT_CLK_PRJ)
+
+__Rationale__: The objective is to list all clocks sources in the project.
+
+__Detailed Description__: For each clock raised by the clock identification tool (see SRS_REQ_FEAT_FN15), find the clock source. 3 types of clock source can be retrieved:
+* Input port : clock source comes from an input port of top of VLSI project
+```python
+entity fpgaicu is
+
+port(
+		Clk_20MHZ      : in  Std_Logic;	 -- input port
+       	CLK_1HZOBC     : in Std_Logic;      -- input port     														
+```		
+* Instance Output : clock source comes from an output of a black box (eg PLL, clock buffer, crypted file)
+```python
+\$1I218\ : CLKINT port map(A => CLK_B, Y => \$1N96\);
+```
+* Signal assignment : clock source comes from signal assignment : direct assignment, assignment with combinational logic, assignment in process
+```python
+clk1 <= clk;  -- direct assignment
+
+clk1 <= clk and not B; -- assignment with combinational logic
+
+process(clk, rst)
+begin
+   	if rst ='0' then 
+        clk_div <= '0'; -- assignment in process
+	elsif rising_edge(clk) then
+        clk_div <= NOT clk_div;
+	end if;
+end process;
+```
+
+Each clock source is tagged with the entity name, architecture name, the filename, line number. This creates a list of clock sources.
+
+__Limitations__: none
 
