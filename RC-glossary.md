@@ -33,5 +33,20 @@ __mapLoc__ | Location (expressed in line number) in the VLSI file of the declara
 __nbLine__ | Number of lines of the VLSI file.
 __processLoc__ | Location (expressed in line number) in the VLSI file of the declaration of the processName.
 __processName__ | Name of the VHDL process. When no process is present in VLSI file, the field is left empty. When the process has no label, then the field returns “unnamed”.
-__RegisterLoc__ | Name of register used In synchronous process. When process is not synchronous, the field is left empty.
+__registerLoc__ | Name of register used In synchronous process. When process is not synchronous, the field is left empty.
+__registerName__ | Location (expressed in line number) in the VLSI file of the usage of the registerName.
+__registerRange__ | Range of the signal called registerName (for type discrete, the range is equal to 1)
+__registerType__ | Type of the signal called registerName (discrete, vector, …)
+__resetSignalLoc__ | Location (expressed in line number) in the VLSI file of the usage of the resetSignalName.
+__resetSignalName__ | Name of asynchronous reset signal used In synchronous process. When process has no asynchronous reset, the field is left empty.
+__ruleName__ | Name of the rule
+__signalTag__ | SignalTag is used to identify the different signal for launch logicalCone ( register, inputComb, IO).
+__sinkLoc__ | Location (expressed in line number) in the VLSI file of the usage of the SinkName.
+__sinkName__ | Name of the destinataire when used the logical cone function
+__sinkType__ | Type of the signal called SinkName (process, assignment, …)
+__sourceLoc__ | Location (expressed in line number) in the VLSI file of the usage of the SourceName.
+__sourceName__ | Name of the source when used the logical cone function
+__sourceType__ | Type of the signal called SourceName (process, assignment, …)
+__violationType__ | Name of violation for rule Algo
+
 
