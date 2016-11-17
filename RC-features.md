@@ -8,7 +8,7 @@ All report files are created by default in directories:
 
 Reports are named rc_report_tool\_`RuleID`\_`RuleName`.xml for tools selector execution and rc_report_rule\_`RuleID`\_`RuleName`.xml for rules (algo and help) selector execution.
 
-All xml report files are based on xsd schemas that are available in the delivery: rc_report_tool.xsd validates the tool reports and rc_report_rule.xsd validates the rule ones.
+All xml report files are based on xsd schemas that are available in the delivery: [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xsd/rc_report_tool.xsd) validates the tool reports while [rc_report_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xsd/rc_report_tool.xsd) validates the rule ones.
 
 Here is a detailed description of:
 
