@@ -96,7 +96,8 @@ First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag
 ```xml
 <handBook>
 	<handBook_fileName>C:\Projects\Handbook\handbook_CNE.xml</handBook_fileName>
-</handBook>```
+</handBook>
+```
 
 Handbooks are now available, and handbook_CNE.xml should be imported. Click on Rule Selector and see if rules are detected in the pop-up:
 
@@ -115,7 +116,8 @@ Alias created in Root Directory can also be used:
 <handBook>
 	<handBook_fileName>$HANDBOOK_ROOT\handbook_CNE.xml</handBook_fileName>
 	<handBook_fileName>C:\Handbook\handbook_STD.xml</handBook_fileName>
-</handBook>```
+</handBook>
+```
 
 As you can see, $HANDBOOK_ROOT replaces C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\Lot 1 - Handbook\Handbook\rulesets\
 
