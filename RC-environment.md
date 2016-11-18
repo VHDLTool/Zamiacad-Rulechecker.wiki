@@ -18,7 +18,7 @@ The present documentation guide relies on following software versions:
 * ZamiaCad 0.11.4
 * Rule Checker 4.0
 
-First, you must install eclipse Neon 64bits :
+First, you must install Eclipse Neon 64bits :
 
 * A download is available at [http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/1a/eclipse-java-neon-1a-win32-x86_64.zip](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/1a/eclipse-java-neon-1a-win32-x86_64.zip)
 
@@ -40,5 +40,5 @@ Finally go to:
 * in field “JRE Home” browse directory where Jre is installed (for example : C:\Program Files (x86)\Java\jre1.8.0_45) 
 * Finish -> Select New Jre -> ok
 
-You are now ready to either import the development project then [compile](RC-compilation) it, or [install](RC-installation) the Rulechecker plugin and use it.
+You are now ready to either import the Rulechecker development project then [compile](RC-compilation) it, or [install](RC-installation) the Rulechecker plugin and use it.
 
