@@ -1,4 +1,4 @@
-Home page
+[Home page] (..)
  
 [Architecture](RC-architecture)
  
