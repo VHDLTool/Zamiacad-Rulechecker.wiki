@@ -8,7 +8,20 @@ All report files are created by default in directories:
 
 Reports are named rc_report_tool\_`RuleID`\_`RuleName`.xml for tools selector execution and rc_report_rule\_`RuleID`\_`RuleName`.xml for rules (algo and help) selector execution.
 
-All xml report files are based on xsd schemas that are available in the delivery: [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xsd/rc_report_tool.xsd) validates the tool reports while [rc_report_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xsd/rc_report_rule.xsd) validates the rule ones.
+All xml report files are based on xsd schemas that are available in the delivery: [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_tool.xsd) validates the tool reports while [rc_report_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_rule.xsd) validates the rule ones.
+
+The xml report files can be opened and operated using MS Excel as well as LibreOffice Calc. To be able to display them properly in Calc you have to setup 2 xslt import scripts, [ImportRules.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportRules.xsl) and [ImportTools.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportTools.xsl).
+
+To add an xslt import filter in LibreOffice Calc please do the following:
+* Open the Tool menu then select "XML Filer Settings"
+![](./resources/features/RCXMLFilers.png)
+* In the popup create a New filter
+![](./resources/features/RCXMLFiltersNew.png)
+* Fill the "General" part by setting a name, the type of file and application used (LibreOffice Calc .ods)
+![](./resources/features/RCImportRulesGeneral.png)
+* Fill the "Transformation" part by setting the docType (xml) and select your xslt import script
+![](./resources/features/RCImportRulesTransfo.png)
+* Close the popus, you can now open the log files with LibreOffice Calc 
 
 Here is a detailed description of:
 
