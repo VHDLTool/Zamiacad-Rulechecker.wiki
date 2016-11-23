@@ -1,1 +1,0 @@
-The RuleChecker can be executed from the command line to verify an existing VLSI project.
