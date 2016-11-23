@@ -6,6 +6,8 @@ An existing VLSI project can be verified with the following command:
 
 where ECLIPSE_HOME is the eclipse path and PROJECT is the VLSI project root path.
 
+Reports are generated in the folder specified by rc_config.xml (by default in rule_checker\reporting). 
+
 ***
 For example: 
 
