@@ -11,6 +11,6 @@ Reports are generated in the folder specified by rc_config.xml (by default in ru
 ***
 For example: 
 
-   D:/eclipse-neon/eclipsec.exe -nosplash -application org.zamia.plugin.Check D:/VLSI/Sample
+>D:/eclipse-neon/eclipsec.exe -nosplash -application org.zamia.plugin.Check D:/VLSI/Sample
 
-   The Sample directory contains the VHDL files and the rulechecker directory.
+The Sample directory contains the VHDL files and the rulechecker directory.
