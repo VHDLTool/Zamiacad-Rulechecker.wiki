@@ -1,10 +1,10 @@
 The Rulechecker can be executed from a command-line interface. As a pre-requisite the Zamiacad plugin must be installed in eclipse.
 
-An existing VLSI project can be executed with the following command:
+An existing VLSI project can be verified with the following command:
 
 >%ECLIPSE_HOME% -nosplash -application org.zamia.plugin.Check %PROJECT%
 
-where ECLIPSE_HOME is the eclipse path and PROJECT is the project root path.
+where ECLIPSE_HOME is the eclipse path and PROJECT is the VLSI project root path.
 
 ***
 For example: 
