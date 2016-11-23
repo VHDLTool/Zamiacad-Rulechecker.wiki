@@ -9,3 +9,4 @@ It describes for both Windows and Linux environment:
 * How to [install](RC-installation) the tool as a Zamiacad plugin
 * How to [use](RC-usage) the tool as a Zamiacad plugin
 * A detailed description of the [features](RC-features) 
+* [Enhancement](RC enhancement)
