@@ -7,3 +7,4 @@ We are now ready to use the Rulechecker. We can:
 * [Configure](RC-configuration) it
 * [Launch](RC-launch) tools and rules verification
 
+The ZamiaCad-Rulechecker can be executed from command line.
