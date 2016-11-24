@@ -1,4 +1,4 @@
-As a preamble the reading of the user guide would be useful to fully understand the next chapters.
+As a preamble, the reading of the [user guide](RC-usage) would be useful to fully understand the next chapters.
 
 Here is a detailed description of:
 
@@ -40,5 +40,5 @@ To add an xslt import filter in LibreOffice Calc please do the following:
 
 ![](./resources/features/RCImportRulesTransfo.png)
 
-* Close the popus, you can now open the log files with LibreOffice Calc 
+* Close the popup, you can now open the log files with LibreOffice Calc 
 
