@@ -4,7 +4,7 @@
  
 [Technical environment and references](RC-environment) 
  
-[Implementing a rule](RC-implementation)
+[Implementing a rule](RC-implementing)
  
 [Compilation](RC-compilation) 
  
