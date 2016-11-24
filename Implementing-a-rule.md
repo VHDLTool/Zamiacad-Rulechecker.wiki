@@ -1,4 +1,4 @@
-This topic describes how the Rulechecker can be enhanced by adding a new rule.
+This topic describes how the Rulechecker can be enhanced by implementing a rule from the handbook.
 
 The zamia-eclipse-plugin project must be modified in the following way:
 * Create a new class for the rule named Rule<RULE_ID>.java in the org.zamia.plugin.tool.vhdl.rules.impl.std package for a standard rule and in the org.zamia.plugin.tool.vhdl.rules.impl.gen for a generic rule.
