@@ -15,8 +15,8 @@ The synthesis reports are named rc_report_tool.xml and rc_report_rule.xml
 All XML report files are based on xsd schemas that are available in the delivery: 
 * [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_tool.xsd) validates the tools reports  
 * [rc_report_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_rule.xsd) validates the rules reports
-* [rc_synthesys_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_tool.xsd) validates the tools synthesis report  
-* [rc_synthesys_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_rule.xsd) validates the rules synthesys report
+* [rc_synthesis_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_tool.xsd) validates the tools synthesis report  
+* [rc_synthesis_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_rule.xsd) validates the rules synthesys report
 
 # LibreOffice Calc usage
 
