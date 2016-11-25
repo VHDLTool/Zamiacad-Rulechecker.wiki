@@ -18,6 +18,8 @@ All XML report files are based on xsd schemas that are available in the delivery
 * [rc_synthesis_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_tool.xsd) validates the tools synthesis report  
 * [rc_synthesis_rule.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_synthesis_rule.xsd) validates the rules synthesys report
 
+The rulechecker also generates an XML synthesis report for the rules that is compatible to the *SonarQube Test Coverage* plugin. The xsd schema is the following: [rc_sonarqube_rule_report.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_sonarqube_rule_report.xsd)
+
 # LibreOffice Calc usage
 
 The XML report files can be opened and operated using MS Excel as well as LibreOffice Calc. To be able to display them properly in Calc you have to setup the corresponding xslt import scripts, [ImportRules.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportRules.xsl), [ImportTools.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportTools.xsl), [ImportRuleSynthesis.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportRuleSynthesis.xsl) and [ImportToolSynthesis.xsl](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/ImportToolSynthesis.xsl).
