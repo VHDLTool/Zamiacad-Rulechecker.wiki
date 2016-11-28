@@ -12,7 +12,7 @@ Here is an example of UNIX bash:
 
 >PROJECT=HOME/CNES/zamia-dev/RULE_CHECKER/trunk/_tests/TestRuleCheck/Top>
 
-$ECLIPSE_HOME -nosplash -application org.zamia.plugin.Check $PROJECT
+>$ECLIPSE_HOME -nosplash -application org.zamia.plugin.Check $PROJECT
 
 Reports are generated in the folder specified by rc_config.xml (by default in rule_checker\reporting). 
 
