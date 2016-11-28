@@ -18,6 +18,6 @@ UNIX bash example:
 
 >ECLIPSE_HOME=/opt/eclipse/eclipse
 
->PROJECT=HOME/CNES/zamia-dev/RULE_CHECKER/trunk/_tests/TestRuleCheck/Top>
+>PROJECT=HOME/CNES/zamia-dev/RULE_CHECKER/trunk/_tests/TestRuleCheck/Sample>
 
 >$ECLIPSE_HOME -nosplash -application org.zamia.plugin.Check $PROJECT
