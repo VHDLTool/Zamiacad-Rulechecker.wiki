@@ -124,7 +124,7 @@
 	</xsl:template>
 
 	<!-- Columns configuration for resetSignal -->
-	<xsl:template name="resetColumnsConfiguration">
+	<xsl:template name="resetSignalColumnsConfiguration">
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- Rst signal name -->
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- Rst signal loc -->
