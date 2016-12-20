@@ -40,5 +40,5 @@ Finally go to:
 * in field “JRE Home” browse directory where Jre is installed (for example : C:\Program Files (x86)\Java\jre1.8.0_45) 
 * Finish -> Select New Jre -> ok
 
-You are now ready to either import the Rulechecker development project then [compile](RC-compilation) it, or [install](RC-installation) the Rulechecker plugin and use it.
+You are now ready to either [install](RC-installation) the Rulechecker plugin and use it or [modify](RC-develop) (improve or enhance) the Rulechecker plugin. 
 
