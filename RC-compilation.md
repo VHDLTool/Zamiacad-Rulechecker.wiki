@@ -1,4 +1,4 @@
-These tasks need a Eclipse IDE for Java EE Developers version.
+Please refer do [[RC-environment]] for software prerequite prior to this plugin compilation.
 
 To create a plugin to be added in an existed version of eclipse, we shall proceed as follows:
 First, we have to create a new project. This project has to be a “feature project”.
