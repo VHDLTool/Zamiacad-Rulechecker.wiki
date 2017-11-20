@@ -22,15 +22,18 @@
 				<style:table-column-properties fo:break-before="auto" style:column-width="6.000cm"/>
 			</style:style>
 			<style:style style:name="co3" style:family="table-column">
-				<style:table-column-properties fo:break-before="auto" style:column-width="6.000cm"/>
+				<style:table-column-properties fo:break-before="auto" style:column-width="12.000cm"/>
 			</style:style>
 			<style:style style:name="co4" style:family="table-column">
-				<style:table-column-properties fo:break-before="auto" style:column-width="3.000cm"/>
+				<style:table-column-properties fo:break-before="auto" style:column-width="6.000cm"/>
 			</style:style>
 			<style:style style:name="co5" style:family="table-column">
 				<style:table-column-properties fo:break-before="auto" style:column-width="3.000cm"/>
 			</style:style>
 			<style:style style:name="co6" style:family="table-column">
+				<style:table-column-properties fo:break-before="auto" style:column-width="3.000cm"/>
+			</style:style>
+			<style:style style:name="co7" style:family="table-column">
 				<style:table-column-properties fo:break-before="auto" style:column-width="40.000cm"/>
 			</style:style>
 			
@@ -57,10 +60,11 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co1" table:default-cell-style-name="Default"/> <!-- RuleCheckerVersion -->
 		<table:table-column table:style-name="co2" table:default-cell-style-name="Default"/> <!-- ExecutionDate -->
-		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- UID -->
-		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- Status -->
-		<table:table-column table:style-name="co5" table:default-cell-style-name="Default"/> <!-- Nb Failed -->
-		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- File -->
+		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- Inputs -->
+		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- UID -->
+		<table:table-column table:style-name="co5" table:default-cell-style-name="Default"/> <!-- Status -->
+		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Nb Failed -->
+		<table:table-column table:style-name="co7" table:default-cell-style-name="Default"/> <!-- File -->
 	</xsl:template>
 
 	<!-- ============================================================================== -->
@@ -71,6 +75,7 @@
 	<xsl:template name="Headers">
 		<table:table-cell office:value-type="string"><text:p>R.C Version</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Execution date</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Inputs</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Rule name</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Status</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Nb Failed</text:p></table:table-cell>
@@ -82,9 +87,17 @@
 	<!-- ============================================================================== -->
 
 	<!-- Mandatory elements -->
-	<xsl:template name="Elements">
+	<xsl:template name="Elements1">
+		<xsl:param name="elementNb" />
 		<table:table-cell><text:p><xsl:value-of select="/rc:ruleReporting/rc:ruleCheckerVersion"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="/rc:ruleReporting/rc:executionDate"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="/rc:ruleReporting/rc:Inputs/rc:File[$elementNb]"/></text:p></table:table-cell>
+	</xsl:template>
+	
+	<xsl:template name="Elements2">
+		<table:table-cell><text:p><xsl:value-of select="/rc:ruleReporting/rc:ruleCheckerVersion"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="/rc:ruleReporting/rc:executionDate"/></text:p></table:table-cell>
+		<table:table-cell><text:p></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="@UID"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:status"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:nbFailed"/></text:p></table:table-cell>
@@ -133,23 +146,43 @@
 						<table:table-header-rows>
 							<table:table-row table:style-name="ro0">
 								<xsl:call-template name="Headers" />
-
 							</table:table-row>
 						</table:table-header-rows>
 
 						<!-- ================= Body =========================== -->
+						<xsl:for-each select="rc:ruleReporting/rc:Inputs/rc:File">
+							<xsl:choose>
+								<xsl:when test="not((position() mod 2) = 0)">
+									<table:table-row table:style-name="ro2">
+										<xsl:call-template name="Elements1" >
+											<xsl:with-param name="elementNb" select="position()" />
+										</xsl:call-template>
+									</table:table-row>
+								</xsl:when>
+								<!-- ===== Change color ===== -->
+								<xsl:otherwise>									
+									<table:table-row table:style-name="ro1">
+										<xsl:call-template name="Elements1" >
+											<xsl:with-param name="elementNb" select="position()" />
+										</xsl:call-template>
+									</table:table-row>
+								</xsl:otherwise>
+							</xsl:choose>
+								
+						</xsl:for-each>
+						
 						<xsl:for-each select="rc:ruleReporting/rc:Rule">
 							<xsl:choose>
 								<xsl:when test="not((position() mod 2) = 0)">
 									<table:table-row table:style-name="ro2">
-										<xsl:call-template name="Elements" />
+										<xsl:call-template name="Elements2" />
 
 									</table:table-row>
 								</xsl:when>
 								<!-- ===== Change color ===== -->
 								<xsl:otherwise>									
 									<table:table-row table:style-name="ro1">
-										<xsl:call-template name="Elements" />
+										<xsl:call-template name="Elements2" />
 
 									</table:table-row>
 								</xsl:otherwise>

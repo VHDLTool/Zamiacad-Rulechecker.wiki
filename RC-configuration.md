@@ -9,18 +9,18 @@ Each rc_* file must be located in rule_checker folder, BuildPath.txt must be at 
 
 # rc_config.txt
 
-While using tools of the software (eg: Line counter REQ_FEAT_FN20), you can choose the files that are parsed by editing the file rc_config.txt. This file is auto-generated with \ as default. This way, every file from the top of the project will be parsed.
+While using tools of the software (eg: Line counter REQ_FEAT_FN20), you can choose the files that are parsed by editing the file rc_config.txt. This file is auto-generated with / as default. This way, every file from the top of the project will be parsed.
 
 The file rc_config.txt can be edited as below for example:
 
-* Select a specific folder with his name: \folder_name\
-* Select a specific file with his name: \file_name.vhd or \folder_name\file_name.vhd
+* Select a specific folder with his name: /folder_name/
+* Select a specific file with his name: /file_name.vhd or /folder_name/file_name.vhd
 
 ![](./resources/usage/RCConfigTxt.png)
 
 * Save rc_config.txt and only selected folders and files will be included during next rules checking
 
-**Be careful:** on Linux this file must be edited and the file paths must contain **/** as separators.
+On Linux and Windows the file paths separator is **/**.
 
 # rc_config.xml
 
@@ -39,23 +39,23 @@ You can for example select a log folder. Log folder will have every reports gene
 ```xml
 <root_directory>
  	<alias>LOG_ROOT</alias>
-<path>C:\RC_Reports\plasma</path>
+<path>C:/RC_Reports/plasma</path>
 </root_directory>
 
 <verifiers_parameters>
-$LOG_ROOT\rule_checker\rc_handbook_parameters.xml
+$LOG_ROOT/rule_checker/rc_handbook_parameters.xml
 </verifiers_parameters>
 	
 <log>
-<tool_directory>$LOG_ROOT\reporting\tool\</tool_directory>
+<tool_directory>$LOG_ROOT/reporting/tool/</tool_directory>
 	<tool_fileName>rc_report_tool.xml</tool_fileName>
-	<rule_directory>$LOG_ROOT\reporting\rule\</rule_directory>
+	<rule_directory>$LOG_ROOT/reporting/rule/</rule_directory>
 	<rule_fileName>rc_report_rule.xml</rule_fileName>
 </log>
 ```
 
 `<root_directory>` enables to create an alias. You can create as many as aliases as needed by using each time keyword `<root_directory>`.
-In the example, $LOG_ROOT can then be used instead of the full path C:\RC_Reports\plasma.
+In the example, $LOG_ROOT can then be used instead of the full path C:/RC_Reports/plasma.
 
 ## Logs reports
 
@@ -66,7 +66,7 @@ Two kinds of reports are made:
 
 Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel …) 
 
-If no Log directory is defined through `<root_directory>`, default logs will be in \...\workspace\project\rule_checker\reporting\.
+If no Log directory is defined through `<root_directory>`, default logs will be in \.../workspace/project/rule_checker/reporting\.
 
 Tool reports will be created at `<tool_directory>` location. `<tool_fileName>` will define the prefix to be added at the log filename. The other part of the log filename will contain the tool name that has been executed.
 
@@ -87,7 +87,7 @@ Default rc_config.xml has following content:
 ```xml
 <!-- 
  	<handBook>
- 		<handBook_fileName>C:\Projects\Handbook\handbook_CNE.xml</handBook_fileName>
+ 		<handBook_fileName>/home/zc/Projects/Handbook/handbook_CNE.xml</handBook_fileName>
  	</handBook> 
 -->
 ```
@@ -96,7 +96,7 @@ First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag
 	
 ```xml
 <handBook>
-	<handBook_fileName>C:\Projects\Handbook\handbook_CNE.xml</handBook_fileName>
+	<handBook_fileName>/home/zc/Projects/Handbook/handbook_CNE.xml</handBook_fileName>
 </handBook>
 ```
 
@@ -104,23 +104,23 @@ Handbooks are now available, and handbook_CNE.xml should be imported. Click on R
 
 ![](./resources/usage/RCRuleSelector.png)
 
-You can import several handbooks at once. Just add `<handbook_fileName>` between `<handBook>` tags with the path of another handbook (e.g.: `<handBook_fileName>C:\Handbook\handbook_STD.xml</handBook_fileName>`. STD rules are now imported) 
+You can import several handbooks at once. Just add `<handbook_fileName>` between `<handBook>` tags with the path of another handbook (e.g.: `<handBook_fileName>C:/Handbook/handbook_STD.xml</handBook_fileName>`. STD rules are now imported) 
 
 Alias created in Root Directory can also be used: 
 
 ```xml
 <root_directory>
 	<alias>HANDBOOK_ROOT</alias>
-	<path>C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\LOT 1 – Handbook\rulesets\</path>
+	<path>C:/dev_svn/FPGA/Projects/CNES_TOOL_VHDL/LOT 1 – Handbook/rulesets/</path>
 </root_directory>
 
 <handBook>
-	<handBook_fileName>$HANDBOOK_ROOT\handbook_CNE.xml</handBook_fileName>
-	<handBook_fileName>C:\Handbook\handbook_STD.xml</handBook_fileName>
+	<handBook_fileName>$HANDBOOK_ROOT/handbook_CNE.xml</handBook_fileName>
+	<handBook_fileName>C:/Handbook/handbook_STD.xml</handBook_fileName>
 </handBook>
 ```
 
-As you can see, $HANDBOOK_ROOT replaces C:\dev_svn\FPGA\Projects\CNES_TOOL_VHDL\Lot 1 - Handbook\Handbook\rulesets\
+As you can see, $HANDBOOK_ROOT replaces C:/dev_svn/FPGA/Projects/CNES_TOOL_VHDL/Lot 1 - Handbook/Handbook/rulesets/
 
 # rc_handbook_parameters.xml
 
