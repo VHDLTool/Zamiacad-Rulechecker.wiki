@@ -1,4 +1,4 @@
-Please refer do [[RC-environment]] for software prerequite prior to this plugin build.
+Please refer to [[RC-environment]] for software prerequites prior to this plugin build.
 
 To create a plugin to be added in an existed version of eclipse, we shall proceed as follows:
 First, we have to create a new project. This project has to be a “feature project”.
