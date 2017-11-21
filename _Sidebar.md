@@ -1,4 +1,4 @@
-[Home page] (Home)
+[Home page](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki)
  
 [Architecture](RC-architecture)
  
