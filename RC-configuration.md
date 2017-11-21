@@ -1,6 +1,6 @@
 The Rule Checker uses several configuration files: 
 
-* ZamiaCADís BuildPath.txt,
+* ZamiaCAD‚Äôs BuildPath.txt,
 * rc_config.txt, 
 * rc_config.xml, 
 * rc_handbook_parameters.xml. 
@@ -54,7 +54,7 @@ $LOG_ROOT/rule_checker/rc_handbook_parameters.xml
 </log>
 ```
 
-`<root_directory>` enables to create an alias. You can create as many as aliases as needed by using each time keyword `<root_directory>`.
+`<root_directory>` enables to create an alias. You can create as many aliases as needed by using each time keyword `<root_directory>`.
 In the example, $LOG_ROOT can then be used instead of the full path C:/RC_Reports/plasma.
 
 ## Logs reports
@@ -64,13 +64,13 @@ Two kinds of reports are made:
 * Tool reports 
 * Rule reports (based on handbook files). 
 
-Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel Ö) 
+Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel ‚Ä¶) 
 
 If no Log directory is defined through `<root_directory>`, default logs will be in \.../workspace/project/rule_checker/reporting\.
 
 Tool reports will be created at `<tool_directory>` location. `<tool_fileName>` will define the prefix to be added at the log filename. The other part of the log filename will contain the tool name that has been executed.
 
-For instance, when the tool ìLine Counter (REQ_FEAT_FN20)î is called and the file rc_config.xml contains `<tool_fileName>rc_report_tool.xml</tool_fileName>` the report file is named *rc_report_tool_REQ_FEAT_FN20_Line counter.xml* 
+For instance, when the tool ‚ÄúLine Counter (REQ_FEAT_FN20)‚Äù is called and the file rc_config.xml contains `<tool_fileName>rc_report_tool.xml</tool_fileName>` the report file is named *rc_report_tool_REQ_FEAT_FN20_Line counter.xml* 
 
 The principles are identical for `<rule_directory>` and `<rule_fileName>`. 
 
@@ -92,7 +92,7 @@ Default rc_config.xml has following content:
 -->
 ```
 
-First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag and thus import XML files. Donít forget to modify the path if needed.
+First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag and thus import XML files. Don‚Äôt forget to modify the path if needed.
 	
 ```xml
 <handBook>
@@ -111,7 +111,7 @@ Alias created in Root Directory can also be used:
 ```xml
 <root_directory>
 	<alias>HANDBOOK_ROOT</alias>
-	<path>C:/dev_svn/FPGA/Projects/CNES_TOOL_VHDL/LOT 1 ñ Handbook/rulesets/</path>
+	<path>C:/dev_svn/FPGA/Projects/CNES_TOOL_VHDL/LOT 1 ‚Äì Handbook/rulesets/</path>
 </root_directory>
 
 <handBook>
@@ -132,6 +132,6 @@ Following figure shows content of rc_handbook_parameters.xml configuration file:
 
 The format of the rule checker parameters is the same as the handbook one. For more information on the format please refer to the Handbook User Guide.
 
-In this example, the generic rule GEN_01200 has a single parameter of type ìstringî and value ì_pî that should be checked as a prefix among the analyzed data during the rule verification algorithm. The other standard rule STD_00200 has two parameters of type ìstringî, one is ìclkî and the other is ìclockî, and both should be looked for and contained inside the analyzed data during the rule verification algorithm. 
+In this example, the generic rule GEN_01200 has a single parameter of type ‚Äústring‚Äù and value ‚Äú_p‚Äù that should be checked as a prefix among the analyzed data during the rule verification algorithm. The other standard rule STD_00200 has two parameters of type ‚Äústring‚Äù, one is ‚Äúclk‚Äù and the other is ‚Äúclock‚Äù, and both should be looked for and contained inside the analyzed data during the rule verification algorithm. 
 
 By default the source of the parameters is the rc_handbook_parameters.xml file from the rulechecker, but at runtime the user can choose for each rules a different source, i.e. whether the parameters should be taken from the handbook or from the rulecheker. 
