@@ -6,7 +6,7 @@
  
 [Implementing a rule](RC-implementing)
  
-[Compilation](RC-compilation) 
+[Compilation](RC-plugin-build) 
  
 [Installation](RC-installation) 
  
