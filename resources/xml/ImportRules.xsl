@@ -68,6 +68,8 @@
 	<xsl:template name="CNE_01200ColumnsConfiguration">
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for CNE_02300 -->
@@ -76,6 +78,8 @@
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- Instance -->
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- ClockBefore -->
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- ClockAfter --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for CNE_02400 -->
@@ -84,12 +88,16 @@
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- Instance --> 
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- ResetBefore --> 
 		<table:table-column table:style-name="co3" table:default-cell-style-name="Default"/> <!-- ResetAfter --> 
-		</xsl:template>
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
+	</xsl:template>
 
 	<!-- Columns configuration for CNE_04900 -->
 	<xsl:template name="CNE_04900ColumnsConfiguration">
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_00200 -->
@@ -97,6 +105,8 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_00300 -->
@@ -104,11 +114,14 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Reset --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_00400 -->
 	<xsl:template name="STD_00400ColumnsConfiguration">
-		<!-- Format the columns of the table : No column, nothing to do ! -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_03600_R1 -->
@@ -118,6 +131,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co2" table:default-cell-style-name="Default"/> <!-- Level --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_03600_R2 -->
@@ -125,6 +140,8 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co2" table:default-cell-style-name="Default"/> <!-- Level --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_03800 -->
@@ -133,6 +150,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Register --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_04500 -->
@@ -141,6 +160,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SignalType --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 		
 	<!-- Columns configuration for STD_04600 -->
@@ -149,6 +170,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SignalType --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_04700 -->
@@ -157,6 +180,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Clock --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SignalType --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_04800_R1 -->
@@ -166,6 +191,8 @@
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co2" table:default-cell-style-name="Default"/> <!-- Edge --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 	
 	<!-- Columns configuration for STD_04800_R2 -->
@@ -173,6 +200,8 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co4" table:default-cell-style-name="Default"/> <!-- SourceTag --> 
 		<table:table-column table:style-name="co2" table:default-cell-style-name="Default"/> <!-- Edge --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 	
 	<!-- Columns configuration for STD_05000 -->
@@ -180,6 +209,8 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Sensitivity --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_05300 -->
@@ -187,12 +218,16 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Process --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Sensitivity --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_01800 -->
 	<xsl:template name="STD_01800ColumnsConfiguration">
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Library --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- Columns configuration for STD_03700 -->
@@ -200,6 +235,8 @@
 		<!-- Format the columns of the table -->
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- Reset --> 
 		<table:table-column table:style-name="co6" table:default-cell-style-name="Default"/> <!-- SignalType --> 
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarError -->
+		<table:table-column table:style-name="co10" table:default-cell-style-name="Default"/> <!-- SonarRemediationMsg -->
 	</xsl:template>
 
 	<!-- ============================================================================== -->
@@ -220,6 +257,8 @@
 	<!-- Headers for CNE_01200 -->
 	<xsl:template name="CNE_01200Headers">
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for CNE_02300 -->
@@ -227,6 +266,8 @@
 		<table:table-cell office:value-type="string"><text:p>Instance</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock Before</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock After</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for CNE_02400 -->
@@ -234,28 +275,37 @@
 		<table:table-cell office:value-type="string"><text:p>Instance</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Reset Before</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Reset After</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- Headers for CNE_04900 -->
 	<xsl:template name="CNE_04900Headers">
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_00200 -->
 	<xsl:template name="STD_00200Headers">
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_00300 -->
 	<xsl:template name="STD_00300Headers">
 		<table:table-cell office:value-type="string"><text:p>Reset</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_00400 -->
 	<xsl:template name="STD_00400Headers">
-		<!-- No data to display. Nothing to do ! --> 
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- Headers for STD_03600_R1 -->
@@ -264,12 +314,16 @@
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Level</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_03600_R2 -->
 	<xsl:template name="STD_03600R2Headers">
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Level</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_03800 -->
@@ -277,6 +331,8 @@
 		<table:table-cell office:value-type="string"><text:p>Register</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_04500 -->
@@ -284,6 +340,8 @@
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Signal Type</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_04600 -->
@@ -291,6 +349,8 @@
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Signal Type</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_04700 -->
@@ -298,6 +358,8 @@
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Clock</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Signal Type</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_04800_R1 -->
@@ -306,35 +368,47 @@
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Edge</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_04800_R2 -->
 	<xsl:template name="STD_04800R2Headers">
 		<table:table-cell office:value-type="string"><text:p>Source Tag</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Edge</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- Headers for STD_05000 -->
 	<xsl:template name="STD_05000Headers">
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Sensitivity</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_05300 -->
 	<xsl:template name="STD_05300Headers">
 		<table:table-cell office:value-type="string"><text:p>Process</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>Sensitivity</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_01800 -->
 	<xsl:template name="STD_01800Headers">
 		<table:table-cell office:value-type="string"><text:p>Library</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- Headers for STD_03700 -->
 	<xsl:template name="STD_03700Headers">
 		<table:table-cell office:value-type="string"><text:p>Reset</text:p></table:table-cell>
 		<table:table-cell office:value-type="string"><text:p>SignalType</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Error</text:p></table:table-cell>
+		<table:table-cell office:value-type="string"><text:p>Sonar Remediation Message</text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- ============================================================================== -->
@@ -355,6 +429,8 @@
 	<!-- CNE_01200 elements -->
 	<xsl:template name="CNE_01200Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_01200/rc:Process"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_01200/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_01200/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- CNE_02300 elements -->
@@ -362,6 +438,8 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02300/rc:Instance"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02300/rc:ClockBefore"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02300/rc:ClockAfter"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02300/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02300/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- CNE_02400 elements -->
@@ -369,23 +447,31 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02400/rc:Instance"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02400/rc:ResetBefore"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02400/rc:ResetAfter"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02400/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_02400/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- CNE_04900 elements -->
 	<xsl:template name="CNE_04900Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:CNE_04900/rc:Clock"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_04900/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:CNE_04900/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_00200 elements -->
 	<xsl:template name="STD_00200Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_00200/rc:Clock"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_00200/rc:Process"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_00200/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_00200/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_00300 elements -->
 	<xsl:template name="STD_00300Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_00300/rc:Reset"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_00300/rc:Process"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_00300/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_00300/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_00400 elements -->
@@ -399,12 +485,16 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R1/rc:Process"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R1/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R1/rc:Level"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R1/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R1/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_03600_R2 elements -->
 	<xsl:template name="STD_03600R2Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R2/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R2/rc:Level"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R2/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03600_R2/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_03800 elements -->
@@ -412,6 +502,8 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03800/rc:Register"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03800/rc:Clock"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03800/rc:Process"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03800/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03800/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_04500 elements -->
@@ -419,6 +511,8 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04500/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04500/rc:Clock"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04500/rc:SignalType"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04500/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04500/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_04600 elements -->
@@ -426,6 +520,8 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04600/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04600/rc:Clock"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04600/rc:SignalType"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04600/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04600/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_04700 elements -->
@@ -433,6 +529,8 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04700/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04700/rc:Clock"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04700/rc:SignalType"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04700/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04700/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_04800_R1 elements -->
@@ -441,35 +539,47 @@
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R1/rc:Process"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R1/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R1/rc:Edge"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R1/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R1/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_04800_R2 elements -->
 	<xsl:template name="STD_04800R2Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R2/rc:SourceTag"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R2/rc:Edge"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R2/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_04800_R2/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_05000 elements -->
 	<xsl:template name="STD_05000Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_05000/rc:Process"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_05000/rc:Sensitivity"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_05000/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_05000/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 
 	<!-- STD_05300 elements -->
 	<xsl:template name="STD_05300Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_05300/rc:Process"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_05300/rc:Sensitivity"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_05300/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_05300/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_01800 elements -->
 	<xsl:template name="STD_01800Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_01800/rc:Library"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_01800/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_01800/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- STD_03700 elements -->
 	<xsl:template name="STD_03700Elements">
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03700/rc:Reset"/></text:p></table:table-cell>
 		<table:table-cell><text:p><xsl:value-of select="rc:STD_03700/rc:SignalType"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03700/rc:SonarQubeMsg/rc:SonarError"/></text:p></table:table-cell>
+		<table:table-cell><text:p><xsl:value-of select="rc:STD_03700/rc:SonarQubeMsg/rc:SonarRemediationMsg"/></text:p></table:table-cell>
 	</xsl:template>
 	
 	<!-- ============================================================================== -->
