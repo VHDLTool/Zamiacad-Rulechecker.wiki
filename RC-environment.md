@@ -22,6 +22,9 @@ First, you must install Eclipse Oxygen 32bits :
 
 * A download is available at [https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip)
 
+**Note**: if Eclipse Oxygen is used on Ubuntu 16.04, eclipse.ini file have to be modified to force GTK2 usage: 
+![](./resources/installation/RCEclipseConfigUbuntu64.png)
+
 Next, you must install maven:
 
 * A download is available at [http://download.eclipse.org/technology/m2e/releases](http://download.eclipse.org/technology/m2e/releases)
@@ -39,6 +42,7 @@ Finally go to:
 * Window -> Preferences -> Java -> Installed JREs -> Add -> Standard VM 
 * in field “JRE Home” browse directory where Jre is installed (for example : C:\Program Files (x86)\Java\jre1.8.0_151) 
 * Finish -> Select New Jre -> ok
+* Project unselect "Build Automatically"
 
 You are now ready to either [install](RC-installation) the Rulechecker plugin and use it or [modify](RC-development) (improve or enhance) the Rulechecker plugin. 
 

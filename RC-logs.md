@@ -2,15 +2,15 @@
 
 All XML report files are created by default in directories:
 
-* “$PROJECT_ROOT\rule_checker\reporting\rule\Algo\rc_report_rule_RuleID_RuleName\” for rules algo reports
-* “$PROJECT_ROOT\rule_checker\reporting\rule\Help\rc_report_rule_RuleID_RuleName\” for rules help reports
-* “$PROJECT_ROOT\rule_checker\reporting\rule” for rules synthesis report
-* “$PROJECT_ROOT\rule_checker\reporting\tool\rc_report_tool_RuleID_RuleName\” for tools reports
-* “$PROJECT_ROOT\rule_checker\reporting\tool” for tools synthesis report
+* “$PROJECT_ROOT/rule_checker/reporting/rule/Algo/rc_report_rule_RuleID_RuleName/” for rules algo reports
+* “$PROJECT_ROOT/rule_checker/reporting/rule/Help/rc_report_rule_RuleID_RuleName/” for rules help reports
+* “$PROJECT_ROOT/rule_checker/reporting/rule” for sonarqube and rules synthesis reports
+* “$PROJECT_ROOT/rule_checker/reporting/tool/rc_report_tool_RuleID_RuleName/” for tools reports
+* “$PROJECT_ROOT/rule_checker/reporting/tool” for tools synthesis report
 
-Reports are named rc_report_tool\_`RuleID`\_`RuleName`.xml for tools selector execution and rc_report_rule\_`RuleID`\_`RuleName`.xml for rules (algo and help) selector execution.
+Reports are named rc_report_tool/_`RuleID`/_`RuleName`.xml for tools selector execution and rc_report_rule/_`RuleID`/_`RuleName`.xml for rules (algo and help) selector execution.
 
-The synthesis reports are named rc_report_tool.xml and rc_report_rule.xml
+The synthesis reports are named rc_report_tool.xml and rc_report_rule.xml and rc_sonarqube_rule_report.xml
 
 All XML report files are based on xsd schemas that are available in the delivery: 
 * [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_tool.xsd) validates the tools reports  
