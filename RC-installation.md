@@ -9,4 +9,4 @@ Use the path of the project « zamia-plugin-update » as in the following screen
 
 Select the plugin and launch the installation.
 
-**Note**: eclipse have to be launched with the "-clean" parameter before and after the installation.
+**Note**: eclipse has to be launched with the "-clean" parameter before and after the installation.
