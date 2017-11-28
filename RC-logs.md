@@ -10,7 +10,7 @@ All XML report files are created by default in directories:
 
 Reports are named rc_report_tool/_`RuleID`/_`RuleName`.xml for tools selector execution and rc_report_rule/_`RuleID`/_`RuleName`.xml for rules (algo and help) selector execution.
 
-The synthesis reports are named rc_report_tool.xml and rc_report_rule.xml and rc_sonarqube_rule_report.xml
+The synthesis reports are named rc_report_tool.xml, rc_report_rule.xml and rc_sonarqube_rule_report.xml
 
 All XML report files are based on xsd schemas that are available in the delivery: 
 * [rc_report_tool.xsd](https://raw.githubusercontent.com/wiki/VHDLTool/Zamiacad-Rulechecker/resources/xml/rc_report_tool.xsd) validates the tools reports  
