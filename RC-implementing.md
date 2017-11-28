@@ -8,6 +8,7 @@ The zamia-eclipse-plugin project must be modified in the following way:
 * Install it as eclipse plugin from the generated zamiacad-update-site.
 
 __Focus on customization of sonarqube messages for failed rules__:
+
 A dedicated class named *SonarQubeRule* groups all *SonarError* and *SonarRemediationMsg* messages for all rules.
 The messages may embed some %s or %i to display the parameters computed by every rule.
 
@@ -15,7 +16,7 @@ Regarding the internal implementation:
 * Every rule is represented by a class in charge of generating its own report thanks to the ReportFile class.
 * Every violation is created and added to the report by:
 `Element violation = reportFile.addViolation(location, entity, architecture);`
-* On the violation the tags specific to the rule are added by (example for the tag Process):
+* For the violation, the tags specific to the rule are added by (example for the tag Process):
 `reportFile.addElement(ReportFile.TAG_PROCESS, processLabel, violation);`
 * Then the *SonarQube* tag is added: (example rule STD_00300)
 `reportFile.addSonarTags(violation, SonarQubeRule.SONAR_ERROR_STD_00300, new Object[] {resetSignal.toString()}, SonarQubeRule.SONAR_MSG_STD_00300, new Object[] {resetSignal.toString(), paramString.toLowerCase()});`
