@@ -47,7 +47,3 @@ Finally go to:
 
 You are now ready to either [install](RC-installation) the Rulechecker plugin and use it or [modify](RC-development) (improve or enhance) the Rulechecker plugin. 
 
-_Note_ If you encounter an error like this one
-`CoreException: Could not calculate build plan: Plugin org.apache.maven.plugins:maven-compiler-plugin:2.0.2 or one of its dependencies could not be resolved: Failed to read artifact descriptor for org.apache.maven.plugins:maven-compiler-plugin:jar:2.0.2: ArtifactResolutionException: Failure to transfer org.apache.maven.plugins:maven-compiler-plugin:pom:2.0.2 from https://repo.maven.apache.org/maven2 was cached in the local repository, resolution will not be reattempted until the update interval of central has elapsed or updates are forced. Original error: Could not transfer artifact org.apache.maven.plugins:maven-compiler-plugin:pom:2.0.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org`
-
-delete the folder C:\Users\you\.m2\ and clean the project
