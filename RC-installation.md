@@ -23,5 +23,5 @@ Select the plugin and launch the installation.
 In this case, it is recommended to:
 * desinstall the plugin in Eclipse HMI,
 * quit Eclipse,
-* lauch Eclipse again in a command line such as "eclipse -clean",
+* launch Eclipse again in a command line such as "eclipse -clean",
 * and then install the new version of the plugin.
