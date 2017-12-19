@@ -19,4 +19,9 @@ Use the path of the project « zamia-plugin-update » as in the following screen
 
 Select the plugin and launch the installation.
 
-**Note**: eclipse has to be launched with the "-clean" parameter before and after the installation.
+**Note**: sometimes Eclipse does not update the plugin as expected (the version of the plugin can be verified in Eclipse HMI). 
+In this case, it is recommended to:
+* desinstall the plugin in Eclipse HMI,
+* quit Eclipse,
+* lauch Eclipse again in a command line such as "eclipse -clean",
+* and then install the new version of the plugin.
