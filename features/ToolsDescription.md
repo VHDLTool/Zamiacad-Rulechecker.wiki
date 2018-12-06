@@ -6,7 +6,7 @@ __Detailed Description__: Clocks are detected according to the definition given 
 
 The criteria for detecting clock are:
 
-* Clock signal detection is done inside “process”
+* Clock signal detection is done inside ï¿½processï¿½
 * The following expressions shall represent a rising edge clock
   * `RISING_EDGE(clk_signal_name)`
   * `clk_signal_name = '1' and clk_signal_name'EVENT`
@@ -15,10 +15,10 @@ The criteria for detecting clock are:
   * `not clk_signal_name'STABLE and clk_signal_name = '1'`
 * The following expressions shall represent a falling edge clock
   * `FALLING_EDGE(clk_signal_name)`
-  * `clk_signal_name = '0' and clk_signal_name’EVENT`
-  * `clk_signal_name’EVENT and clk_signal_name = '0'`
+  * `clk_signal_name = '0' and clk_signal_nameï¿½EVENT`
+  * `clk_signal_nameï¿½EVENT and clk_signal_name = '0'`
   * `clk_signal_name = '0' and not clk_signal_name'STABLE`
-  * `not clk_signal_name’STABLE and clk_signal_name = '0'`
+  * `not clk_signal_nameï¿½STABLE and clk_signal_name = '0'`
 
 The VHDL TOOL shall be able to detect different clocks per process.
 
@@ -26,7 +26,7 @@ __Limitations__: The VHDL TOOL is only capable to detect clocks inside process. 
 
 Furthermore, the VHDL TOOL does not detect clocks when they are combined with additional combinatory.
 
-In this example the clock signal clk_A isn’t detected:
+In this example the clock signal clk_A isnï¿½t detected:
 
 ```python
 P_TEST2 : process(clk_A, A_reset, B_reset)
@@ -49,7 +49,7 @@ __Rationale__: The objective is to identify all asynchronous reset signals in a 
 __Detailed Description__:  Asynchronous reset detection is done according to the following sequence:
 
 * Detect process of type synchronous. Such a process involves a clock signal.
-* Identify asynchronous reset by searching any signal declared in condition statement out of the “if…end if” statement involving the clock signal.
+* Identify asynchronous reset by searching any signal declared in condition statement out of the ï¿½ifï¿½end ifï¿½ statement involving the clock signal.
 
 __Limitations__: The resets are attached to process not registers at this stage of progress.
 
@@ -81,7 +81,7 @@ __Limitations__: none at this level.
 
 __Rationale__: The objective is to return logical cone ascending and descending for a selected object in the VLSI project.
 
-__Detailed Description__:  with the help of the "SRS_REQ_FEAT_OBJ_ID" function, a report is built containing all object of VLSI project (register, combinational input, I/O component or top of FPGA). With the “rc_handbook_parameters.xml” the user choose an object and the number of stages.
+__Detailed Description__:  with the help of the "SRS_REQ_FEAT_OBJ_ID" function, a report is built containing all object of VLSI project (register, combinational input, I/O component or top of FPGA). With the ï¿½rc_handbook_parameters.xmlï¿½ the user choose an object and the number of stages.
 
 When the user executes the "SRS_REQ_FEAT_AR3" function, 2 reports are built one descending and one ascending.
 
@@ -101,7 +101,7 @@ In the ascending report, the logical cone function searches the different sinks 
 
 To find a signal sink of the selected object,
  
-* We consider all signals at the left of the operator “<=”, for example: in this assignment signal_A is signal sink of the selected signal_B. 
+* We consider all signals at the left of the operator ï¿½<=ï¿½, for example: in this assignment signal_A is signal sink of the selected signal_B. 
   `Signal_A <= signal_B and signal_C;`
 * We consider the signals appearing in the condition of an if: in this example the signal "clk_selA_int" is signal sink of signals "A_reset" and "clk_A".
 ```python
@@ -124,11 +124,11 @@ For this research the user can see some stop condition:
 
 __Limitations__: The user can choose the max stage number, some signals may have many sources or sinks, and treatment of logical cone can be very long, it is recommended to gradually increase the stage number to prevent the tool turns long without giving control to the user.
 
-#Clock Mix Edge (SRS_REQ_FEAT_AR6)
+# Clock Mix Edge (SRS_REQ_FEAT_AR6)
 
 __Rationale__: The objective is to check that there is only one edge detection mechanism used for each clock source.
 
-__Detailed Description__:  Search Clock VHDL elements in VLSI project with “Clock identification” function, and verify that clock are always used with the same edge (falling edge or rising edge).
+__Detailed Description__:  Search Clock VHDL elements in VLSI project with ï¿½Clock identificationï¿½ function, and verify that clock are always used with the same edge (falling edge or rising edge).
 
 Three reports are created:
 * The most detailed report contains all clocks per entity per process. Each clock is connected to a specific clock source as obtained in SRS_REQ_FEAT_CLK_PRJ. Then, for each clock used in process, the edge is indicated, so it permits to identify on which process a particular clock source is used either on rising or falling edge.
@@ -141,7 +141,7 @@ __Limitations__: none at this level.
 
 __Rationale__: The objective is to check that reset signal uses two distinct activation level.
 
-__Detailed Description__:  Search Reset VHDL elements in VLSI project with “Reset identification” function, and verify that the reset signal is used with two distinct activation levels.
+__Detailed Description__:  Search Reset VHDL elements in VLSI project with ï¿½Reset identificationï¿½ function, and verify that the reset signal is used with two distinct activation levels.
 
 Three reports are created:
 * The most detailed report contains all reset per entity per process. Each reset is connected to a specific reset source as obtained in SRS_REQ_FEAT_RST_PRJ. Then, for each reset used in process, the level is indicated, so it permits to identify on which process a particular reset source is used either on high or low level.
@@ -212,7 +212,7 @@ begin
    	if rst ='0' then 
         rst_resync <= '0'; -- assignment in process
 	elsif rising_edge(clk) then
-        rst_resync <= ‘1’;
+        rst_resync <= ï¿½1ï¿½;
 	end if;
 end process;
 ```
@@ -232,8 +232,8 @@ __Detailed Description__: With the help on the clock identification tool (see SR
   * Discrete : Std_logic
   * Vector : Std_logic_vector, Array
   * Vector Part : individual use of bit in vector signal
-  * Record : Aggregation of heterogenous elements – custom definition
-  * Enumeration : List of states – custom definition
+  * Record : Aggregation of heterogenous elements ï¿½ custom definition
+  * Enumeration : List of states ï¿½ custom definition
 * Each register is attached to a synchronous process and thus a clock signal.
 
 The list of parameters reported for each register is given in the synthesis section.
@@ -252,8 +252,8 @@ __Detailed Description__: With the help on the clock identification tool (see SR
   * Discrete : Std_logic
   * Vector : Std_logic_vector, Array
   * Vector Part : individual use of bit in vector signal
-  * Record : Aggregation of heterogenous elements – custom definition
-  * Enumeration : List of states – custom definition
+  * Record : Aggregation of heterogenous elements ï¿½ custom definition
+  * Enumeration : List of states ï¿½ custom definition
 
 The list of parameters reported for each input is given in the synthesis section.
 
@@ -265,7 +265,7 @@ __Rationale__: The objective is to list all Input/output in the project.
 
 __Detailed Description__: For each component in VLSI project, list all Input/output.
 
-In this example, the function list the signals appearing in the “port” element: “Clk_20MHZ”, “RESET_N”, … as input/output object.
+In this example, the function list the signals appearing in the ï¿½portï¿½ element: ï¿½Clk_20MHZï¿½, ï¿½RESET_Nï¿½, ï¿½ as input/output object.
 ```python
 library IEEE;
 use IEEE.Std_Logic_1164.all;

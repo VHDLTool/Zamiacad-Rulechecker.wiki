@@ -135,3 +135,5 @@ The format of the rule checker parameters is the same as the handbook one. For m
 In this example, the generic rule GEN_01200 has a single parameter of type “string” and value “_p” that should be checked as a prefix among the analyzed data during the rule verification algorithm. The other standard rule STD_00200 has two parameters of type “string”, one is “clk” and the other is “clock”, and both should be looked for and contained inside the analyzed data during the rule verification algorithm. 
 
 By default the source of the parameters is the rc_handbook_parameters.xml file from the rulechecker, but at runtime the user can choose for each rules a different source, i.e. whether the parameters should be taken from the handbook or from the rulecheker. 
+
+Then, you can [launch](Launch.md) the project

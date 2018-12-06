@@ -10,5 +10,5 @@
 ## Importing the Zamiacad-Rulechecker project from GitHub
 Proceed as above with the URI _https://github.com/VHDLTool/Zamiacad-Rulechecker.git_.
 
-## Building the plugin
-To produce a new plugin packaging you have to [build the plugin](RC-plugin-build).
+## Compiling and debugging the plugin
+The Java code can be [compiled and debugged](Compiling.md).

@@ -31,5 +31,7 @@ The user selects which rules he wants to check and then click on launch button.
 
 A status is given for all executed rules with associated reports in case of failed **algo** rules or reported **help** rules.
 
-The user can click on the reports in the "Log file" column to open them.
+The user can click on the reports in the "Log file" column to open them. 
+
+See the detailed description of the [logs reports](Logs.md).
 

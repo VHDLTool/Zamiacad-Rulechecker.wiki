@@ -14,7 +14,7 @@ Accept to do the full build.
 ## How to import library from a file imported in the project?
 
 * Import libraries into project by means of eclipse (through import -> file system, etc.)
-* Add in the BuildPath.txt: local  LIB_NAME  “file”
+* Add in the BuildPath.txt: local  LIB_NAME  ï¿½fileï¿½
 
 ![](./resources/usage/RCAddLibLocal.png)
 
@@ -37,4 +37,4 @@ Accept to do the full build.
 * In that case, all files belonging to the project defined by top DPULOGIC will be compiled within library SOLODPUL.
 * Note that brackets are mandatory when defining the default library name.
 
-Then, you can [build](RC-build) the project
+Then, you can [build](Build.md) the project

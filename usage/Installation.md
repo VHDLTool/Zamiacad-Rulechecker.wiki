@@ -1,20 +1,20 @@
 The Deployable Plugin is an archive called zamia-plugin-update_V5.0.zip.
 To install this plugin in an existing eclipse, you must follow the procedure shown below: 
 
-<img src="https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/resources/installation/RCInstallNewSoftware.png" width="300" >
+![](./resources/installation/RCInstallNewSoftware.png)
 
 
 Click on add on the right to the add button 
 
-<img src="https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/resources/installation/add.jpg" width="500" >
+![](./resources/installation/add.jpg)
 
 Select local and choose the folder you extracted the zamiacad-Rulechekcer plugin
 
-<img src="https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/resources/installation/local.jpg" width="500" >
+![]("./resources/installation/local.jpg)
 
 Use the path of the project « zamia-plugin-update » as in the following screenshot:
 
-<img src="https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/resources/installation/RCAddRepository.png" width="500" >
+![](./resources/installation/RCAddRepository.png) 
 
 
 Select the plugin and launch the installation.
@@ -25,3 +25,5 @@ In this case, it is recommended to:
 * quit Eclipse,
 * launch Eclipse again in a command line such as "eclipse -clean",
 * and then install the new version of the plugin.
+
+Next step is to [configure](Configuration.md) the Rule Checker.
