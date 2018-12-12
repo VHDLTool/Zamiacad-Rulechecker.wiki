@@ -43,7 +43,7 @@ Next, you have to install __JDK 1.8 32 bits__:
 
 Finally go to:
 * Window -> Preferences -> Java -> Installed JREs -> Add -> Standard VM 
-* in field “JRE Home” browse directory where Jre is installed (for example : C:\Program Files (x86)\Java\jre1.8.0_151) 
+* in field "JRE Home" browse directory where Jre is installed (for example : C:\Program Files (x86)\Java\jre1.8.0_151) 
 * Finish -> Select New Jre -> ok
 * Project unselect "Build Automatically"
 

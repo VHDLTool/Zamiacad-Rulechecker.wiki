@@ -1,4 +1,4 @@
-As a preamble, the reading of the [User guide](./usage/usage.md) would be useful to fully understand the next chapters.
+As a preamble, the reading of the [User guide](../usage/usage.md) would be useful to fully understand the next chapters.
 
 Here is a detailed description of:
 
