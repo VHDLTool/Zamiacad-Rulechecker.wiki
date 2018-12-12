@@ -32,7 +32,7 @@ __libraryNameLoc__ | Location (expressed in line number) in the VLSI file of the
 __mapLoc__ | Location (expressed in line number) in the VLSI file of the declaration of the signal mapping.
 __nbLine__ | Number of lines of the VLSI file.
 __processLoc__ | Location (expressed in line number) in the VLSI file of the declaration of the processName.
-__processName__ | Name of the VHDL process. When no process is present in VLSI file, the field is left empty. When the process has no label, then the field returns “unnamed”.
+__processName__ | Name of the VHDL process. When no process is present in VLSI file, the field is left empty. When the process has no label, then the field returns "unnamed".
 __registerLoc__ | Name of register used In synchronous process. When process is not synchronous, the field is left empty.
 __registerName__ | Location (expressed in line number) in the VLSI file of the usage of the registerName.
 __registerRange__ | Range of the signal called registerName (for type discrete, the range is equal to 1)

@@ -8,7 +8,7 @@ Then run it.
 ![](./resources/compilation/RCDebugLaunch.jpg)
 
 It will launch a new Eclipse instance with the new plugin installed. From there you can test the plugin and debug your code in your previous environment.
-Note: you’ll need to reconfigure a new VHDL project since workspaces are separated between the 2 instances.
+Note: you'll need to reconfigure a new VHDL project since workspaces are separated between the 2 instances.
 
 
-When the code is successfully tested, it can be [built](Plugin-build.md) as a deployable plugin.
+When the code is successfully tested, it can be [built](Plugin-build) as a deployable plugin.

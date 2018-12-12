@@ -12,7 +12,7 @@ Select local and choose the folder you extracted the zamiacad-Rulechekcer plugin
 
 ![]("./resources/installation/local.jpg)
 
-Use the path of the project « zamia-plugin-update » as in the following screenshot:
+Use the path of the project "zamia-plugin-update" as in the following screenshot:
 
 ![](./resources/installation/RCAddRepository.png) 
 

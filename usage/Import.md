@@ -14,7 +14,7 @@ Accept to do the full build.
 ## How to import library from a file imported in the project?
 
 * Import libraries into project by means of eclipse (through import -> file system, etc.)
-* Add in the BuildPath.txt: local  LIB_NAME  �file�
+* Add in the BuildPath.txt: local  LIB_NAME  'file'
 
 ![](./resources/usage/RCAddLibLocal.png)
 

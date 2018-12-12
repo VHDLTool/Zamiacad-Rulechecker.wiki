@@ -2,11 +2,11 @@
 
 All XML report files are created by default in directories:
 
-* “$PROJECT_ROOT/rule_checker/reporting/rule/Algo/rc_report_rule_RuleID_RuleName/” for rules algo reports
-* “$PROJECT_ROOT/rule_checker/reporting/rule/Help/rc_report_rule_RuleID_RuleName/” for rules help reports
-* “$PROJECT_ROOT/rule_checker/reporting/rule” for sonarqube and rules synthesis reports
-* “$PROJECT_ROOT/rule_checker/reporting/tool/rc_report_tool_RuleID_RuleName/” for tools reports
-* “$PROJECT_ROOT/rule_checker/reporting/tool” for tools synthesis report
+* "$PROJECT_ROOT/rule_checker/reporting/rule/Algo/rc_report_rule_RuleID_RuleName/" for rules algo reports
+* "$PROJECT_ROOT/rule_checker/reporting/rule/Help/rc_report_rule_RuleID_RuleName/" for rules help reports
+* "$PROJECT_ROOT/rule_checker/reporting/rule" for sonarqube and rules synthesis reports
+* "$PROJECT_ROOT/rule_checker/reporting/tool/rc_report_tool_RuleID_RuleName/" for tools reports
+* "$PROJECT_ROOT/rule_checker/reporting/tool" for tools synthesis report
 
 Reports are named rc_report_tool/_`RuleID`/_`RuleName`.xml for tools selector execution and rc_report_rule/_`RuleID`/_`RuleName`.xml for rules (algo and help) selector execution.
 
