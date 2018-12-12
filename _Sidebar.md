@@ -1,6 +1,6 @@
 - [Home page](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki)
  
-- [Architecture](RC-architecture.md)
+- [Architecture](./RC-architecture.md)
  
 - [Technical environment and references](RC-environment.md) 
  
