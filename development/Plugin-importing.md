@@ -11,4 +11,4 @@
 Proceed as above with the URI _https://github.com/VHDLTool/Zamiacad-Rulechecker.git_.
 
 ## Compiling and debugging the plugin
-The Java code can be [compiled and debugged](Compiling.md).
+The Java code can be [compiled and debugged](Compiling).

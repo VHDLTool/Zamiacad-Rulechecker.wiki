@@ -26,9 +26,9 @@ First, you must install Eclipse Oxygen 32bits :
  
 ![](./resources/RCEclipseConfigUbuntu64.png)
 
-To simply [install and use](usage/usage.md) the plugin, make sure that java1.8 is installed on your computer.
+To simply [install and use](usage/usage) the plugin, make sure that java1.8 is installed on your computer.
 
-To be able to [modify](development/Development.md) (improve or enhance) the plugin code, it is necessary to install the following:
+To be able to [modify](development/Development) (improve or enhance) the plugin code, it is necessary to install the following:
  
 * A download of __Maven__ is available at [http://download.eclipse.org/technology/m2e/releases](http://download.eclipse.org/technology/m2e/releases)
 

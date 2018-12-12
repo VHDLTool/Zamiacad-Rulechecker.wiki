@@ -6,19 +6,19 @@ Enter a project name (eg: plasma). Go next.
 
 You can choose the top level of your fpga (eg: tbench). You may leave it empty and add it later. Go next.
 
-Please note that �toplevel� is a keyword used by ZamiaCad and so it can�t be used as an entity or architecture name:
+Please note that "toplevel" is a keyword used by ZamiaCad and so it can't be used as an entity or architecture name:
 
 ![](./resources/usage/RCTopLevel.png)
 
-You can choose any handbook ruleset in the tool (eg: handbook_CNE.xml). If you have more than one handbook ruleset, press �add new handbook� and choose a new handbook ruleset. You may leave it empty and add it later. Handbook rulesets have XML extension. Go next. 
+You can choose any handbook ruleset in the tool (eg: handbook_CNE.xml). If you have more than one handbook ruleset, press "add new handbook" and choose a new handbook ruleset. You may leave it empty and add it later. Handbook rulesets have XML extension. Go next. 
 
 ![](./resources/usage/RCChooseHandbook.png)
 
-A full project build will be requested. You can decline it since we don�t have source files in our project. If you build the project, a folder [BP External Sources] is created and BuildPath.txt will report an error:
+A full project build will be requested. You can decline it since we don't have source files in our project. If you build the project, a folder [BP External Sources] is created and BuildPath.txt will report an error:
 
 ![](./resources/usage/RCFullProjectRequested.png)
 
-Next, you can [import](Import.md) your project content.
+Next, you can [import](Import) your project content.
 
 
 
