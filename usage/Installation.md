@@ -26,4 +26,4 @@ In this case, it is recommended to:
 * launch Eclipse again in a command line such as "eclipse -clean",
 * and then install the new version of the plugin.
 
-Next step is to [configure](Configuration) the Rule Checker.
+Next step is to  [create](Create) the VLSI project.

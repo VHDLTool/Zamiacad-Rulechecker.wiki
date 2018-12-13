@@ -18,7 +18,7 @@ A full project build will be requested. You can decline it since we don't have s
 
 ![](./resources/usage/RCFullProjectRequested.png)
 
-Next, you can [import](Import) your project content.
+Next, you can check and adjust the [configuration files](Configuration).
 
 
 

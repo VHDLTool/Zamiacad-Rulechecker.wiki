@@ -10,5 +10,5 @@ Then run it.
 It will launch a new Eclipse instance with the new plugin installed. From there you can test the plugin and debug your code in your previous environment.
 Note: you'll need to reconfigure a new VHDL project since workspaces are separated between the 2 instances.
 
-
+Then you can [implement](Implementing) a new rule.
 When the code is successfully tested, it can be [built](Plugin-build) as a deployable plugin.

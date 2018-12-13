@@ -6,11 +6,11 @@ Then, write at the end of the file: toplevel **TBENCH**. Even if **tbench** is d
 
 ![](./resources/usage/RCTouchToBuild.png)
 
-If you are not asked to build your project or have declined it, you can build it later. Right-click on the plasma folder in the ZamiaCAD Navigator view and Touch to build on **BuildPath.txt**.
+If you are not asked to build your project or have declined it, you can build it later. Right-click on the project folder in the ZamiaCAD Navigator view and Touch to build on **BuildPath.txt**.
 
 ![](./resources/usage/RCTwoNodes.png) 
 
-We are now ready to start using the Rulechecker by [configuring] (Configuration) the rule checker.
+The RuleChecker is ready to be [launched](Launch).
 
 
 

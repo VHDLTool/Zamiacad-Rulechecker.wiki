@@ -1,12 +1,13 @@
 To use the ZamiaCad-Rulechecker we shall proceed as follows:
-* First [create](Create) a VLSI project
-* Next, [import](Import) the project content
-* Then [build](Build) the project
+* First [install](Installation) the RuleChecker plugin
+* Then [create](Create) a VLSI project
+* The Rule Checker [configuration files](Configuration) can be adjusted
+* Next step is to [import](Import) the project content
+* Then [build](Build) the VLSI project
 
 We are now ready to use the Rulechecker. We can:
-* [Install](Installation) the plugin
-* [Configure](Configuration) it
+
 * [Launch](Launch) tools and rules verification
 * [Exploit](Logs) tools and rules log reports
 
-The ZamiaCad-Rulechecker can be executed from [command line](Command-line).
+The ZamiaCad-Rulechecker can also be executed from [command line](Command-line).

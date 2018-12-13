@@ -138,4 +138,4 @@ In this example, the generic rule GEN_01200 has a single parameter of type "stri
 
 By default the source of the parameters is the rc_handbook_parameters.xml file from the rulechecker, but at runtime the user can choose for each rules a different source, i.e. whether the parameters should be taken from the handbook or from the rulecheker. 
 
-Then, you can [launch](Launch) the project
+Then, you can  [import](Import) your project content.
