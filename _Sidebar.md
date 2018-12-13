@@ -5,7 +5,7 @@
 - [Technical environment and references](RC-environment) 
  
 - [Usage](usage/Usage)
-    - [Creation of VLSI project](usage/Create) 
+    - [Creation of VLSI project](Create) 
     - [Importing files](usage/Import) 
     - [Building the VLSI project](usage/Build) 
     - [Installing the plugin](usage/Installation)
