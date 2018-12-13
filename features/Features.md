@@ -1,4 +1,4 @@
-As a preamble, the reading of the [User guide](../usage/usage) would be useful to fully understand the next chapters.
+As a preamble, the reading of the [User guide](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Usage) would be useful to fully understand the next chapters.
 
 Here is a detailed description of:
 

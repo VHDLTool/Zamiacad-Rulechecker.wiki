@@ -1,7 +1,7 @@
 # List of tools
 * [Clocks Identification (FEAT_FN15)](#clocks-identification-feat_fn15)  
 * [Reset Identification (FEAT_FN18)](#reset-identification-feat_fn18) 
-* [Package/Library Identification (FEAT_FN19)](#package/library-identification-feat_fn19) 
+* [Package/Library Identification (FEAT_FN19)](#package-and-library-identification-feat_fn19) 
 * [Line Counter (FEAT_FN20)](#line-counter-feat_fn20) 
 * [Clock domain change (FEAT_FN22)](#clock-domain-change-feat_fn22)  
 * [Logical Cone (FEAT_AR3)](#logical-cone-feat_ar3)  
@@ -81,7 +81,7 @@ __Limitations__: The resets are attached to process not registers at this stage 
 
 ---
 
-# Package/Library Identification (FEAT_FN19)
+# Package and Library Identification (FEAT_FN19)
 
 __Rationale__: The objective is to make an exhaustive list of declared libraries so that to identify which libraries are standard ones (IEEE) and which are custom ones developed especially for the project.
 
