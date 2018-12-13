@@ -1,10 +1,10 @@
 - [Home page](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki)
  
-- [Architecture](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/RC-architecture)
+- [Architecture](RC-architecture)
  
 - [Technical environment and references](RC-environment) 
  
-- [Usage](usage/Usage)
+- [Usage](Usage)
     - [Creation of VLSI project](Create) 
     - [Importing files](Import) 
     - [Building the VLSI project](Build) 
@@ -13,13 +13,13 @@
     - [Launching tools and rules verification](Launch) 
     - [View reports](Logs)
 
-- [Development](development/Development)
+- [Development](Development)
     - [Importing the code](Plugin-importing) 
     - [Compiling and debugging](Compiling) 
-    - [Implementing a rule](Implementing)
+    - [Implementing a rule](Implementing) 
     - [Building deployable plugin](Plugin-build) 
  
-- [Features description](features/Features)  
+- [Features description](Features)  
     - [Tools](ToolsDescription)  
     - [Rules](RulesDescription)  
     - [Glossary](Glossary)
