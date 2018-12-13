@@ -22,6 +22,8 @@ The file rc_config.txt can be edited as below for example:
 
 On Linux and Windows the file paths separator is **/**.
 
+Be careful, if file paths separator is \ this might lead to errors in rule of feature reporting.
+
 # rc_config.xml
 
 The rc_config.xml file allows at configuring the paths where handbook rulesets are located, where log reports will be stored.
