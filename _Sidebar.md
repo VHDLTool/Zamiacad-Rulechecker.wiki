@@ -5,11 +5,11 @@
 - [Technical environment and references](RC-environment) 
  
 - [Usage](Usage)
+    - [Installing the plugin](Installation)
     - [Creation of VLSI project](Create) 
+    - [Configuring](Configuration)
     - [Importing files](Import) 
     - [Building the VLSI project](Build) 
-    - [Installing the plugin](Installation)
-    - [Configuring](Configuration)
     - [Launching tools and rules verification](Launch) 
     - [View reports](Logs)
 
