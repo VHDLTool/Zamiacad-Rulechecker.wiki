@@ -3,32 +3,32 @@ Please refer to [the environment](https://github.com/VHDLTool/Zamiacad-Rulecheck
 To create a plugin to be added in an existed version of eclipse, we shall proceed as follows:
 First, we have to create a new project. This project has to be a "feature project".
  
-![](./resources/build/RCPluginCreation.png)
+[[/development/build/RCPluginCreation.png]]
 
 On the next window, you must select "Initialize from the plug-ins list"
  
-![](./resources/build/RCInitializeFromList.png)
+[[/development/build/RCInitializeFromList.png]]
  
 In the tab "Plug-ins" of the file "feature.xml", add the two Zamia plug-ins, as in the following screenshot:
  
-![](./resources/build/RCAddTwoPlugins.png)
+[[/development/build/RCAddTwoPlugins.png]]
 
 Then modify the size "Download Size" and "Installation Size" for the two plug-ins as shown below:
  
-![](./resources/build/RCDowloadSize.png)
+[[/development/build/RCDowloadSize.png]]
  
 Save the modifications.
 Then, we have to create a new project. This new project has to be "Update Site Project".
  
-![](./resources/build/RCUpdateSiteProject.png)
+[[/development/build/RCUpdateSiteProject.png]]
 
 In the tab "Site Map" of the folder "site.xml" create a new category "CAD".
  
-![](./resources/build/RCAddNewCategory.png)
+[[/development/build/RCAddNewCategory.png]]
 
 In this category, add the feature you have created before. Then save the modifications and launch a build by selected the feature.
  
-![](./resources/build/RCAddTheFeature.png)
+[[/development/build/RCAddTheFeature.png]]
  
 The new plug-in is now available in the project "zamia-plugin-update". 
 

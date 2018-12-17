@@ -27,19 +27,19 @@ The XML report files can be opened and operated using MS Excel as well as LibreO
 To add an xslt import filter in LibreOffice Calc please do the following:
 * Open the Tool menu then select "XML Filer Settings"
 
-![](./resources/features/RCXMLFilters.png)
+[[/usage/resources/features/RCXMLFilters.png]]
 
 * In the popup create a New filter
 
-![](./resources/features/RCXMLFiltersNew.png)
+[[/usage/resources/features/RCXMLFiltersNew.png]]
 
 * Fill the "General" part by setting a name, the type of file and application used (LibreOffice Calc .ods)
 
-![](./resources/features/RCImportRulesGeneral.png)
+[[/usage/resources/features/RCImportRulesGeneral.png]]
 
 * Fill the "Transformation" part by setting the docType (xml) and select your xslt import script
 
-![](./resources/features/RCImportRulesTransfo.png)
+[[/usage/resources/features/RCImportRulesTransfo.png]]
 
 * Close the popup, you can now open the log files with LibreOffice Calc 
 

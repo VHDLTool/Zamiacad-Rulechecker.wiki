@@ -19,6 +19,7 @@
 * [Sensitivity list for combinational process (STD_05300)](#sensitivity-list-for-combinational-process-std_05300)  
 * [Unsuitability of signal initialization in declaration section  (STD_06800)](#unsuitability-of-signal-initialization-in-declaration-section-std_06800)  
 
+
 # Help
 
 ## Primitive Isolation (STD_01800)
@@ -250,14 +251,13 @@ __Limitations__: at this level none, see parent for any limitation.
 
 __Rationale__: The objective is to check that no signal is initialized inside the declaration section.
 
-__Detailed Description__:  Search for signals declaration inside every architectures of PLD project. Verify that no signal is initialized. In case of initialization, just after the type declaration, the initialization value is written with following format ":= INIT_VALUE;" where INIT_VALUE depends on the types of the declared signal. To search of signals declaration, the native parser from ZamiaCad is used.
-For example, for MULT_STD_06800.vhd file, ZamiaCad native parser should list following signals :
-
-![](./resources/STD_06800/signals_list.png)
-
+__Detailed Description__:  Search for signals declaration inside every architectures of PLD project. Verify that no signal is initialized. In case of initialization, just after the type declaration, the initialization value is written with following format ":= INIT_VALUE;" where INIT_VALUE depends on the types of the declared signal.  
+To search of signals declaration, the native parser from ZamiaCad is used.  
 Then it consists in going to declaration line for every signal.
-Declaration happens between name of architecture (architecture logic of mult is) and begin
-Then, declaration is formalized by such keyword "signal ..."
+Declaration happens between name of architecture (architecture logic of mult is) and begin.  
+For example, errors will be raised for lines 55 and 56 in the following file:
+
+[[/features/resources/STD_06800/example.png]]
 
 __Limitations__: none at this level.
 

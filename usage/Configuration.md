@@ -16,7 +16,7 @@ The file rc_config.txt can be edited as below for example:
 * Select a specific folder with his name: /folder_name/
 * Select a specific file with his name: /file_name.vhd or /folder_name/file_name.vhd
 
-![](./resources/usage/RCConfigTxt.png)
+[[/usage/resources/usage/RCConfigTxt.png]]
 
 * Save rc_config.txt and only selected folders and files will be included during next rules checking
 
@@ -30,7 +30,7 @@ The rc_config.xml file allows at configuring the paths where handbook rulesets a
 
 Default rc_config.xml should look like this:
 
-![](./resources/usage/RCConfigXML.png)
+[[/usage/resources/usage/RCConfigXML.png]]
 
 The user can modify location and rebuild the project to apply changes.
 
@@ -104,7 +104,7 @@ First, remove comment tags `<!--` and `-->`. This will activate `<handbook>` tag
 
 Handbooks are now available, and handbook_CNE.xml should be imported. Click on Rule Selector and see if rules are detected in the pop-up:
 
-![](./resources/usage/RCRuleSelector.png)
+[[/usage/resources/usage/RCRuleSelector.png]]
 
 You can import several handbooks at once. Just add `<handbook_fileName>` between `<handBook>` tags with the path of another handbook (e.g.: `<handBook_fileName>C:/Handbook/handbook_STD.xml</handBook_fileName>`. STD rules are now imported) 
 
@@ -130,7 +130,7 @@ Handbook rules may rely on existing generic rules. A generic rule is composed of
 
 Following figure shows content of rc_handbook_parameters.xml configuration file:
 
-![](./resources/usage/RCHandbookParameters.png)
+[[/usage/resources/usage/RCHandbookParameters.png]]
 
 The format of the rule checker parameters is the same as the handbook one. For more information on the format please refer to the Handbook User Guide.
 

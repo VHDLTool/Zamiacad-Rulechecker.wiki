@@ -24,7 +24,7 @@ First, you must install Eclipse Oxygen 32bits :
 
 **Note**: if Eclipse Oxygen is used on Ubuntu 16.04, eclipse.ini file have to be modified to force GTK2 usage:
  
-![](./resources/RCEclipseConfigUbuntu64.png)
+[[/resources/RCEclipseConfigUbuntu64.png]]
 
 To simply [install and use](Usage) the plugin, make sure that java1.8 is installed on your computer.
 

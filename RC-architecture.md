@@ -1,6 +1,6 @@
 The figure shown below represents the simplified architecture for the VHDL TOOL providing that all SOW requirements are covered.
 
-![](./resources/RCSimplifiedArchitecture.png)
+[[/resources/RCSimplifiedArchitecture.png]]
 
 The parts represented in gray show the existing architecture of ZamiaCad plugin.
 

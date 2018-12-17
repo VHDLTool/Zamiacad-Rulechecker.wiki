@@ -4,7 +4,7 @@ Tools Verification can be executed from menu rule checker -> tools selector on t
 
 A window then appears with a list of all tools supported by rule checker:
 
-![](./resources/usage/RCToolSelector.png)
+[[/usage/resources/usage/RCToolSelector.png]]
 
 Only one tool needs parameters (REQ_AR3_Logical_Cone) and the source is inevitably the rulechecker. This cannot be changed.
 
@@ -18,7 +18,7 @@ Rules Verification can be executed from menu rule checker -> rules selector on t
 
 A window then appears with a list of all rules imported from handbook rulesets defined by rc_config.xml.
 
-![](./resources/usage/RCRuleSelector.png)
+[[/usage/resources/usage/RCRuleSelector.png]]
 
 Rules are classified in 2 categories:
 
