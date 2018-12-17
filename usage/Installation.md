@@ -6,7 +6,7 @@ To install this plugin in an existing eclipse, you must follow the procedure sho
 
 Click on add on the right to the add button 
 
-![](./resources/installation/add.jpg)
+<img src="./resources/installation/add.jpg" width="500" >
 
 Select local and choose the folder you extracted the zamiacad-Rulechekcer plugin
 
