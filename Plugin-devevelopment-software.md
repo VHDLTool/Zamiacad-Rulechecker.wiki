@@ -7,6 +7,7 @@ First, you must install Eclipse Oxygen 32bits :
 To be able to modify (improve or enhance) the plugin code, it is necessary to install the following:
  
 * A download of __Maven__ is available at [http://download.eclipse.org/technology/m2e/releases](http://download.eclipse.org/technology/m2e/releases)
+This can also be done from Eclipse market place -> Maven integration for eclipse.
 
 To install __Plug-in Development Environment (PDE)__ for Eclipse IDE for Java Developers Oxygen SR2:
 
