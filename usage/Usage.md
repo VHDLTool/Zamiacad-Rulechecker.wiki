@@ -1,6 +1,6 @@
 To use the ZamiaCad-Rulechecker we shall proceed as follows:
 * First [install Eclipse](Eclipse-installation) on your computer
-* Then[install](Installation) the RuleChecker plugin
+* Then [install](Installation) the RuleChecker plugin
 * Then [create](Create) a VLSI project
 * The Rule Checker [configuration files](Configuration) can be adjusted
 * Next step is to [import](Import) the project content
