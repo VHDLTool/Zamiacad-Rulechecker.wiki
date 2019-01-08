@@ -6,7 +6,7 @@ First, you must install Eclipse Oxygen 32bits (the plugin was successfully teste
  
 [[/resources/RCEclipseConfigUbuntu64.png]]
 
-To simply [install and use](Usage) the plugin, make sure that java1.8 is installed on your computer.
+Make sure that java1.8 is installed on your computer.
 
 The Deployable Plugin is an archive called zamia-plugin-update_V5.0.zip.
 To install this plugin in an existing eclipse, you must follow the procedure shown below: 
