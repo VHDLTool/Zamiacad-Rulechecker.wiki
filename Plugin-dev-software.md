@@ -1,6 +1,6 @@
 The plugin have been developped on windows platform (from windows 7). The development framework was not tested on Linux.
 
-First, you must install Eclipse Oxygen 32bits (the plugin was successfully tested, for execution only, on latest Eclipse release including 64bits version) :
+First, you must install Eclipse Oxygen 32bits :
 
 * A download is available at [https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip)
 
