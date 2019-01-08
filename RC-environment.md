@@ -16,5 +16,5 @@ The present documentation guide relies on following software versions:
 * Java 1.8
 * Eclipse Oxygen
 * ZamiaCad 0.12.0
-* Rule Checker 5.0
+* Rule Checker 6.0
 
