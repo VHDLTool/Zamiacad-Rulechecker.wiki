@@ -14,7 +14,7 @@
     - [View reports](Logs)
 
 - [Development](Development)
-    - [Development framework](Plugin-dev-software)
+    - [Development framework](Plugin-devevelopment-software)
     - [Importing the code](Plugin-importing) 
     - [Compiling and debugging](Compiling) 
     - [Implementing a rule](Implementing) 
