@@ -15,9 +15,9 @@ To install __Plug-in Development Environment (PDE)__ for Eclipse IDE for Java De
 * go to Help -> Install New Software -> In field "Work with" select "Oxygen - http://download.eclipse.org/releases/oxygen/"
 * Then expand General Purpose Tools, then select Eclipse Plug-in Development Environment, then just go to Next, Next, Accept policy, Finish, Restart Eclipse when prompted to do so.
 
-Next, you have to install __JDK 1.8 32 bits__: 
+Next, you have to install __JDK 1.8 32 bits (X86)__: 
 
-* A download is available at [http://download.oracle.com/otn-pub/java/jdk/8u151-b12/e758a0de34e24606bca991d704f6dcbf/jdk-8u151-windows-i586.exe](http://download.oracle.com/otn-pub/java/jdk/8u151-b12/e758a0de34e24606bca991d704f6dcbf/jdk-8u151-windows-i586.exe)
+* A download is available at [https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Finally go to:
 * Window -> Preferences -> Java -> Installed JREs -> Add -> Standard VM 
