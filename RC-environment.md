@@ -18,7 +18,7 @@ The present documentation guide relies on following software versions:
 * ZamiaCad 0.12.0
 * Rule Checker 5.0
 
-First, you must install Eclipse Oxygen 32bits :
+First, you must install Eclipse Oxygen 32bits (the plugin was successfully tested, for execution only, on latest Eclipse release including 64bits version) :
 
 * A download is available at [https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip)
 
