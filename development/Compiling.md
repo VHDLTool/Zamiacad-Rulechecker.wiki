@@ -12,3 +12,5 @@ Note: you'll need to reconfigure a new VHDL project since workspaces are separat
 
 Then you can [implement](Implementing) a new rule.
 When the code is successfully tested, it can be [built](Plugin-build) as a deployable plugin.
+
+In case of errors at boot, check in debug configuration view and select Plug-ins tab. Be sure that Launch with **all workspace and enabled target plug-ins** is select in the rolling frame.
