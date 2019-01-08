@@ -4,7 +4,7 @@ First, you must install Eclipse Oxygen 32bits :
 
 * A download is available at [https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-win32.zip)
 
-To be able to [modify](Development) (improve or enhance) the plugin code, it is necessary to install the following:
+To be able to modify (improve or enhance) the plugin code, it is necessary to install the following:
  
 * A download of __Maven__ is available at [http://download.eclipse.org/technology/m2e/releases](http://download.eclipse.org/technology/m2e/releases)
 
