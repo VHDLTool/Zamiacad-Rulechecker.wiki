@@ -1,4 +1,4 @@
-The plugin have been developped on windows platform (from windows 7). The development framework was not tested on Linux.
+The plugin have been developped on windows platform. The development framework was not tested on Linux.
 
 First, you must install Eclipse Oxygen 32bits :
 
