@@ -15,3 +15,5 @@ When the code is successfully tested, it can be [built](Plugin-build) as a deplo
 
 In case of errors at boot, check in debug configuration view and select Plug-ins tab. Be sure that Launch with **all workspace and enabled target plug-ins** is select in the rolling frame.
 [[/development/resources/compilation/plug-in-conf.jpg]]
+
+In eclipse 64bit be careful to use JavaSE-1.8 based on a JDK1.8 for X64 (instead of X86). Otherwise debug won't launch.
