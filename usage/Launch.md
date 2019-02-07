@@ -35,3 +35,6 @@ The user can click on the reports in the "Log file" column to open them.
 
 See the detailed description of the [logs reports](Logs).
 
+# command line
+
+The analysis can also be done in [command line mode](Command-line)
