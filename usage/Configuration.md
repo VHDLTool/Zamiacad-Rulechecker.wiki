@@ -137,5 +137,92 @@ The format of the rule checker parameters is the same as the handbook one. For m
 In this example, the generic rule GEN_01200 has a single parameter of type "string" and value "_p" that should be checked as a prefix among the analyzed data during the rule verification algorithm. The other standard rule STD_00200 has two parameters of type "string", one is "clk" and the other is "clock", and both should be looked for and contained inside the analyzed data during the rule verification algorithm. 
 
 By default the source of the parameters is the rc_handbook_parameters.xml file from the rulechecker, but at runtime the user can choose for each rules a different source, i.e. whether the parameters should be taken from the handbook or from the rulecheker. 
-
 Then, you can  [import](Import) your project content.
+
+# buildpath.txt
+The buildpath.txt file allow zamiacad to configure the project analysis.
+
+```
+
+#
+# zamiaCAD build configuration file
+#
+# This is basically zamiaCAD's equivalent of a Makefile.
+
+#
+# Entry format (simplified):
+#
+# ( 'extern'|'local'|'default' ) ('recursive'|'nonrecursive') [ 'list' ] ( <library_id> | 'none' ) <path_prefix>
+#
+# environment variables are available bourne shell style ($var), local
+# variables can be assigned using '='
+#
+# certain file name patterns can be excluded from build
+#
+# 'ignore' <pattern>
+#
+# External BuildPath.txt files can be included:
+#
+# 'include' <path>
+#
+# Toplevel(s) to elaborate can be specified:
+#
+# format: [ <library_id> '.' ] <entity_id> [ '(' <architecture_id> ')' ]
+#
+
+#
+# sample entries follow
+#
+
+# All files matching "*.in.vhd*" will be ignored
+# ignore "*.in.vhd*"
+
+# a local variable
+# LEON_SRC="$HOME/projects/workspace/zamia/examples/leonSOC"
+
+# include an external BuildPath.txt
+# include "/projects/leon/BuildPath.txt"
+
+# specify external sources and their target libs
+# extern GRLIB            "$LEON_SRC/lib/grlib"
+# extern TECHMAP          "$LEON_SRC/lib/techmap"
+
+# by default, extern declarations are recursive
+# use the 'nonrecursive' keyword otherwise
+# extern nonrecursive FOO "$LEON_SRC/lib/foo"
+
+# list of external source files:
+# extern list MYLIB "$LEON_SRC/list.txt"
+
+# external sources that are declared readonly will be cached on your local disk 
+# extern readonly SPW     "$LEON_SRC/lib/spw"
+
+# specify a target library for sources inside your workspace
+# local GAISLER "gaisler" 
+
+# exclude a specific subdirectory
+# local none "gaisler/test"
+
+# specify the default target library for local sources
+# you can also use the keyword "NONE" here to exclude sources that
+# reside in no sub directory
+# default none
+
+# specify one or more toplevel(s) (each toplevel will be elaborated automatically)
+# format: [ <LIBRARY> '.' ] <ENTITY [ '(' <ARCHITECTURE> ')' ]
+# toplevel WORK.LEON3MP(RTL)
+# toplevel LEON3S
+```
+## library configuration
+First you have to import library file in your project.
+Then the buildpath.txt file have to be filed with `local LIB_NAME “file”`
+For example : `local A54SXA "54sxa.vhd"`
+
+It is possible to change default library from Work to a custom one.
+```
+#name of the new library NEWWORK instead of default WORK
+default "NEWWORK" 
+#new instanciation of toplevel
+toplevel NEWWORK.TOP
+```
+
