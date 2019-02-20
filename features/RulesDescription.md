@@ -1,16 +1,12 @@
 # List of Rules
 
-* [Primitive Isolation (STD_01800)](#primitive-isolation-std_01800) 
-* [Reset assertion and deassertion (STD_03700)](#reset-assertion-and-deassertion-std_03700)  
-* [Identification of Process Label (CNE_01200)](#identification-of-process-label-cne_01200)  
-* [Preservation of clock name (CNE_02300)](#preservation-of-clock-name-cne_02300)  
-* [Preservation of reset name (CNE_02400)](#preservation-of-reset-name-cne_02400)  
-* [Use of clock signal (CNE_04900)](#use-of-clock-signal-cne_04900)  
 * [Name of clock signal (STD_00200)](#name-of-clock-signal-std_00200)  
 * [Name of reset signal (STD_00300)](#name-of-reset-signal-std_00300)  
 * [Label of process (STD_00400)](#label-of-process-std_00400)  
+* [Primitive Isolation (STD_01800)](#primitive-isolation-std_01800) 
 * [Reset sensitivity level (STD_03600)](#reset-sensitivity-level-std_03600)  
-* [Synchronous elements initialization (STD_03800)](#synchronous-elements-initialization-std_03800)  
+* [Synchronous elements initialization (STD_03800)](#synchronous-elements-initialization-std_03800) 
+* [Reset assertion and deassertion (STD_03700)](#reset-assertion-and-deassertion-std_03700)  
 * [Clock reassignment (STD_04500)](#clock-reassignment-std_04500)  
 * [Clock domain number in the design (STD_04600)](#clock-domain-number-in-the-design-std_04600) 
 * [Number of clock domains per module (STD_04700)](#number-of-clock-domains-per-module-std_04700)  
@@ -18,7 +14,10 @@
 * [Sensitivity list for synchronous process (STD_05000)](#sensitivity-list-for-synchronous-process-std_05000)  
 * [Sensitivity list for combinational process (STD_05300)](#sensitivity-list-for-combinational-process-std_05300)  
 * [Unsuitability of signal initialization in declaration section  (STD_06800)](#unsuitability-of-signal-initialization-in-declaration-section-std_06800)  
-
+* [Identification of Process Label (CNE_01200)](#identification-of-process-label-cne_01200)  
+* [Preservation of clock name (CNE_02300)](#preservation-of-clock-name-cne_02300)  
+* [Preservation of reset name (CNE_02400)](#preservation-of-reset-name-cne_02400)  
+* [Use of clock signal (CNE_04900)](#use-of-clock-signal-cne_04900)  
 
 # Help
 
@@ -57,7 +56,7 @@ This generic requirement is responsible of, with the help of the native AST from
 
 The label name is then compared with the generic parameter defined in the rc_handbook_parameters XML file. 
 
-For CNE_01200, the generic parameter is a prefix that consists of "P_".
+__Parameters__: This rule accept only parameters of type `StringParam`
 
 __Limitations__: none at this level.
 
@@ -115,6 +114,8 @@ __Rationale__: The objective is to check that clock signal name includes "clk" o
 
 __Detailed Description__: Search Clock VHDL elements in VLSI project with [Clock identification](ToolsDescription/#clocks-identification-feat_fn15) function. Verify that the signal name contains string "clk" or "clock". 
 
+__Parameters__: This rule accept only parameters of type `StringParam`
+
 __Limitations__: none at this level
 
 [Top](#list-of-rules)
@@ -125,6 +126,8 @@ __Limitations__: none at this level
 __Rationale__: The objective is to check that reset signal name includes "rst", "reset" or "clr" (for example).
 
 __Detailed Description__:  Search Reset VHDL elements in VLSI project with [Reset identification](ToolsDescription/#reset-identification-feat_fn18) function. Verify that the signal name contains string "rst", "reset" or "clr".
+
+__Parameters__: This rule accept only parameters of type `StringParam`
 
 __Limitations__: none at this level
 
@@ -183,6 +186,8 @@ __Rationale__: The objective is to check that the number of clock source in VLSI
 
 __Detailed Description__: with the help of the [Clock per project](ToolsDescription/#clock-per-project-feat_clk_prj) function, a report is built containing all clock sources of VLSI project. A violation report is built showing all clock sources when this number is higher than the number of expected clock source.
 
+__Parameters__: This rule accept only 1 parameter of type `IntParam`.
+
 __Limitations__: at this level none, see parent for any limitation.
 
 [Top](#list-of-rules)
@@ -193,6 +198,8 @@ __Limitations__: at this level none, see parent for any limitation.
 __Rationale__: The objective is to check that the number of clock sources in each file corresponds to the expectations of the user.
 
 __Detailed Description__: with the help of the [Clock per project](ToolsDescription/#clock-per-project-feat_clk_prj)  function, a report is built containing all clock sources of VLSI project and with the help of the [Clock identification](ToolsDescription/#clocks-identification-feat_fn15) function, a report is built containing all clocks per files with the associated clock source. Rule Checker can build a temporary table with the number of clock source for each file, and a violation report is built showing all clock sources per file when this number is higher than the number of expected clock source.
+
+__Parameters__: This rule accept only 1 parameter of type `IntParam`.
 
 __Limitations__: at this level none, see parent for any limitation.
 
