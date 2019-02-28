@@ -10,7 +10,9 @@ Please note that "toplevel" is a keyword used by ZamiaCad and so it can't be use
 
 [[/usage/resources/usage/RCTopLevel.png]]
 
-You can choose any handbook ruleset in the tool (eg: handbook_CNE.xml). If you have more than one handbook ruleset, press "add new handbook" and choose a new handbook ruleset. You may leave it empty and add it later. Handbook rulesets have XML extension. Go next. 
+The next step is to select the set of rules.
+1. download the rule set (eg: [handbook_CNE.xml](https://github.com/VHDLTool/VHDL_Handbook_CNE/blob/CNE/Rulesets/handbook_CNE.xml) or [handbook_STD.xml](https://github.com/VHDLTool/VHDL_Handbook_STD/blob/master/Rulesets/handbook_STD.xml))
+2. set the handbook(s) paths. If you have more than one handbook ruleset, press "add new handbook" and choose a new handbook ruleset. You may leave it empty and add it later. Handbook rulesets have XML extension. Go next. 
 
 [[/usage/resources/usage/RCChooseHandbook.png]]
 

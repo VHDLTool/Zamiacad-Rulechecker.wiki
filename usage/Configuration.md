@@ -66,7 +66,7 @@ Two kinds of reports are made:
 * Tool reports 
 * Rule reports (based on handbook files). 
 
-Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel …) 
+Both are XML and can be opened with an editor (ZamiaCAD, Notepad++, Excel …).
 
 If no Log directory is defined through `<root_directory>`, default logs will be in \.../workspace/project/rule_checker/reporting\.
 
@@ -82,7 +82,7 @@ Please refer to ZamiaCad_Rule_Checker_Features_Description document for further 
 
 ## Import Rules / Handbook files
 
-Rule Checker is based on XML handbook rulesets. We need to load handbook rulesets into the software. Handbook rulesets can be imported while creating a project or by modifying rc_config.xml.
+Rule Checker is based on XML handbook rulesets (eg: [handbook_CNE.xml](https://github.com/VHDLTool/VHDL_Handbook_CNE/blob/CNE/Rulesets/handbook_CNE.xml) or [handbook_STD.xml](https://github.com/VHDLTool/VHDL_Handbook_STD/blob/master/Rulesets/handbook_STD.xml)). We need to load handbook rulesets into the software. Handbook rulesets can be imported while creating a project or by modifying rc_config.xml.
 
 Default rc_config.xml has following content:
 
