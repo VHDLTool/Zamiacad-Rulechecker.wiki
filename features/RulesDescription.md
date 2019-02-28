@@ -214,7 +214,7 @@ Then check for each file that the name of the file contains name of the "entity"
 | alu_tb.vhd | alu       | PASS |
 | test.vhd | my_test     | FAIL |
 | top_project.vhd | submodule | FAIL |
-|
+
 
 Note 1: a VHDL file can contain several entities. All entity names will be checked with respect to the file name. In case one entity name is not part of the file name, then an error will be raised.
 
@@ -299,12 +299,15 @@ __Detailed Description__: With the help on the clock identification tool (see [C
 The order of clock and reset declarations does not matter as long as they are prior to any other declaration.
 
 Below are examples of detected cases:
-| Code   | Status |
-| -------- | ----------- |
-|entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;| PASS|
-|entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;| PASS|
-|entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic;<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;| FAIL|
-|entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic;<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br>&nbsp;&nbsp;&nbsp;i_clk   : in std_logic;<br>  &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;| FAIL|
+
+entity STD_01700 is <br>
+port (<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic; -- no error<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic;     -- no error<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;
+
+entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic; -- no error<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic; -- no error<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;
+
+entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br> &nbsp;&nbsp;&nbsp;i_clk   : in std_logic; -- error<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic; -- error<br> &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;
+
+entity STD_01700 is <br> port (<br> &nbsp;&nbsp;&nbsp;i_reset : in std_logic; -- no error<br> &nbsp;&nbsp;&nbsp;i_data  : in  std_ulogic_vector(1 downto 0);<br>&nbsp;&nbsp;&nbsp;i_clk   : in std_logic; -- error<br>  &nbsp;&nbsp;&nbsp;o_flag  : out std_ulogic_vector(7 downto 0)<br>  );<br> end STD_01700;| FAIL|
 
 __Limitations__: The rule does not support `global enable` signals. Therefore those signals are not considered as special ports and will not be analyzed during the rule execution.
 
